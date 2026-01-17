@@ -1,0 +1,1478 @@
+/*ESTRUCTURA GENERAL DEL CSS
+    0.- RESET CSS (Línea 14)
+    1.- CUSTOM PROPERTIES (Línea 23)
+    2.- CAMBIOS EN COMÚN PARA TODAS LAS PÁGINAS (Línea 43)
+    3.- CAMBIOS EN LA PÁGINA PRINCIPAL (Línea 330)
+    4.- CAMBIOS EN LA PÁGINA 'SOBRE GRIBENIUK' (Línea 682)
+    5.- CAMBIOS EN LA PÁGINA 'PROYECTOS' (Línea 785)
+    6.- CAMBIOS EN LAS PÁGINAS 'ARTE EN PARED' Y 'PITCHPIPE' (Línea 874)
+    7.- CAMBIOS EN LA PÁGINA 'CONTACTO' (Línea 1062)
+    8.- CAMBIOS EN LA PÁGINA 'POLÍTICAS DE PRIVACIDAD' (Línea 1194)
+    9.- RESPONSIVE (Línea 1233)
+*/
+
+/* 0.- RESET CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* 1.- CUSTOM PROPERTIES */
+:root {
+    --color-fondo: #eff0ef;
+    --fondo-header: #eff0ef80;
+    --fondo-iconos: #73afbe;
+    --fondo-img-grande-lightbox: #e0e5ec;
+    --linea-retrato-contacto: #5EC0D8;
+    --puntos-slider: #bbb;
+    --boton-form: rgb(49, 49, 255);
+    --txt-boton-form-hover: rgb(183, 183, 255);
+    --sombras-lightbox: #c1c1c1;
+    --rgba-azul: 0, 0, 255;
+    --rgba-negro: 0, 0, 0;
+    --rgba-blanco: 255, 255, 255;
+    --rgba-sombras-fotos: 117, 117, 255;
+    --rgba-iconos: 115, 175, 190;
+    --rgba-fondo-footer: 66, 66, 255;
+    --rgba-transp-cita: 239, 240, 239;
+}
+
+/* 2.- CAMBIOS EN COMÚN PARA TODAS LAS PÁGINAS */
+
+/* Cambios en el body */
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-fondo);
+    font-family: "Elms Sans", sans-serif;
+    overflow-x: hidden;
+    /* Evita que se pueda hacer scroll horizontalmente */
+}
+
+/* Cambios realizados en el header */
+
+
+header {
+    backdrop-filter: blur(1.25rem);
+    /* Efecto borroso del header */
+    background-color: var(--fondo-header);
+    border-radius: 6.25rem;
+    padding: 1rem;
+    position: fixed;
+    /* De esta forma el header queda siempre fijo en la parte superior */
+    inset: 1.25rem 4% auto;
+    width: 90%;
+    z-index: 2;
+    /* Orden por el que queda por encima de otros objetos */
+}
+
+.header__div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__button--mobile {
+    /* Botón para abrir menú lateral en móviles */
+    display: none;
+    background: transparent;
+    border: none;
+    padding: .3125rem;
+    cursor: pointer;
+    color: rgba(var(--rgba-azul), 1);
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: end;
+    gap: .625rem;
+}
+
+.header__div {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.header__img {
+    vertical-align: middle;
+    width: 175px;
+}
+
+.header__div--nav {
+    display: flex;
+    padding: .75rem;
+}
+
+.header__a--nav:hover {
+    font-weight: bold;
+}
+
+.header__div--nav:nth-child(3) {
+    background-color: rgba(var(--rgba-blanco), 1);
+    border-radius: 1.875rem;
+    font-weight: bold;
+}
+
+.header__a--nav {
+    text-decoration: none;
+    color: rgba(var(--rgba-azul), 1);
+    font-size: 1.125em;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.contacto {
+    font-weight: bold;
+}
+
+/* Cambios en el main */
+
+main {
+    min-height: calc(100vh - 250px);
+    /* El main mide toda la pantalla menos los 250px de margin-top para respetar la estética del header */
+    padding: 6.875rem 0rem 0rem 0rem;
+    width: 100%;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1,
+h2 {
+    font-family: "Stack Sans Notch", sans-serif;
+    color: rgba(var(--rgba-azul), 1);
+}
+
+h2 {
+    font-size: 2em;
+}
+
+/* Menú lateral en móviles */
+
+.aside__div--mobile {
+    /* Menú lateral */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+aside a {
+    /* Enlaces del menú lateral */
+    text-decoration: none;
+    color: rgba(var(--rgba-azul), 1);
+}
+
+.aside__img--mobile {
+    /* Logotipo del menú lateral */
+    width: 50%;
+    vertical-align: middle;
+}
+
+.main__aside--mobile {
+    /* Cuerpo del menú en móviles */
+    width: 75vw;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.25em;
+    line-height: 2.5rem;
+    font-weight: bold;
+    font-style: italic;
+    background-color: transparent;
+    background-color: rgba(var(--rgba-transp-cita), 1);
+    box-shadow: 0rem .625rem .5625rem .0625rem rgba(var(--rgba-negro), 0.08);
+    /* Fijamos el menú lateral a un lado de la pantalla */
+    position: fixed;
+    inset: 0rem auto 0rem 0rem;
+    padding: 1.875rem;
+    z-index: 3;
+    visibility: hidden;
+    /* Se le da la capacidad de hacer scroll y escondemos la barra de scroll en la pag principal en todo tipo de navegadores */
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    /* Transición de entrada */
+    transform: translateX(-100%);
+    transition: visibility 0.5s linear 0.4s,
+        transform 0.4s ease-in-out;
+}
+
+.main__aside--mobile.visible {
+    visibility: visible;
+    /* Transición de salida al menú */
+    transform: translateX(0);
+    transition:
+        transform 0.4s ease-in-out,
+        visibility 0s linear 0s;
+}
+
+.main__nav--mobile {
+    /* Se quita el formato lista del menú lateral */
+    list-style: none;
+}
+
+.main__ul--mobile {
+    /* Submenús del menú lateral */
+    max-height: 0;
+    /* Fondo con poca opacidad */
+    background-color: rgba(var(--rgba-negro), 0.05);
+    list-style: none;
+    overflow: hidden;
+    margin: 0;
+    /* Transición cada vez que se abre un submenú */
+    transition: max-height 0.5s ease-in-out;
+}
+
+.main__ul--mobile.visible {
+    /* Cambio en el tamaño del submenú cuando se pincha en él */
+    max-height: 1000px;
+}
+
+.main__li--mobile {
+    /* Línea de separación entre cada enlace del menú */
+    border-bottom: .0625rem solid rgba(var(--rgba-azul), 1);
+}
+
+.main__li--mobile:last-of-type {
+    /* Se evitaque se solapen dos bordes a la vez */
+    border: none;
+}
+
+.main__ul--mobile .main__li--mobile {
+    margin: 0 0 0 1.25rem;
+}
+
+/* Cambios en el pie de página */
+footer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.footer__div--top {
+    background-color: rgba(var(--rgba-fondo-footer), 1);
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer__div--links {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.footer__div--logo {
+    display: flex;
+    justify-content: center;
+}
+
+.footer__logo {
+    vertical-align: middle;
+    width: 10.9375rem;
+}
+
+.footer__div-social {
+    display: flex;
+    justify-content: space-around;
+    gap: 1.25rem;
+}
+
+.footer__div-social>div {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    /* Hacemos que el marco de los divs sea totalmente redondo */
+    padding: .625rem;
+    background-color: var(--fondo-header);
+}
+
+.footer__img--social {
+    width: 100%;
+}
+
+.footer__li--top {
+    list-style: none;
+    line-height: 2;
+}
+
+.footer__li--top a {
+    color: rgba(var(--rgba-blanco), 1);
+    text-decoration: none;
+}
+
+.footer__div--contact {
+    text-align: end;
+}
+
+.footer__div--bottom {
+    height: 3.125rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(var(--rgba-negro), 1);
+    color: rgba(var(--rgba-blanco), 1);
+}
+
+/* 3.- CAMBIOS EN LA PÁGINA PRINCIPAL */
+
+.main__h1--fondo {
+    height: calc(100vh - 110px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 4.375em;
+    color: rgba(var(--rgba-azul), 1);
+    padding: 1.25rem;
+    gap: 1.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.main__h1--fondo h1,
+.star {
+    width: 100%;
+    position: absolute;
+    /* Coloca el h1 y la estrella en el centro del div padre */
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    /* Están por encima de los carruseles pero por debajo del header */
+    z-index: 1;
+}
+
+.wrapper {
+    /* Contenedor padre de ambos carruseles */
+    width: 95%;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    /* Degradado a los lados del contenedor */
+    mask-image: linear-gradient(to right,
+            rgba(var(--rgba-negro), 0),
+            rgba(var(--rgba-negro), 1) 20%,
+            rgba(var(--rgba-negro), 1) 80%,
+            rgba(var(--rgba-negro), 0))
+}
+
+@keyframes scrolleft {
+
+    /* Animación hacia la izquierda */
+    to {
+        left: -400px;
+    }
+}
+
+@keyframes scrollright {
+
+    /* Animación hacia la derecha */
+    to {
+        right: -400px;
+    }
+}
+
+.item,
+.item__right {
+    /* Cada uno de los componentes del carrusel */
+    width: 400px;
+    height: 300px;
+    position: absolute;
+}
+
+.item img,
+.item__right img {
+    /* Imagenes de los carruseles */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    opacity: 0.7;
+    /* Sombra de las imágenes */
+    filter: drop-shadow(0 0 .3125rem rgba(var(--rgba-negro), 0.5));
+}
+
+.item {
+    /* Coloca las imágenes fuera del div contenedor*/
+    inset: auto auto auto calc(400px * 8);
+    /* Animación hacia la izquierda con un delay de 30 segundos que se repite infinitamente */
+    animation: scrolleft 30s infinite linear;
+}
+
+.item__right {
+    /* Coloca las imágenes fuera del div contenedor */
+    inset: auto calc(400px * 8) auto auto;
+    /* Animación hacia la derecha con un delay de 30 segundos que se repite infinitamente */
+    animation: scrollright 30s infinite linear;
+}
+
+.item-uno {
+    /* Total del delay entre el total de imagenes multiplicado por la diferencia del total de imágenes y la posición de esta menos uno (para situarse fuera del div) */
+    animation-delay: calc(30s / 8 * (8 - 1) * -1);
+}
+
+.item-dos {
+    animation-delay: calc(30s / 8 * (8 - 2) * -1);
+}
+
+.item-tres {
+    animation-delay: calc(30s / 8 * (8 - 3) * -1);
+}
+
+.item-cuatro {
+    animation-delay: calc(30s / 8 * (8 - 4) * -1);
+}
+
+.item-cinco {
+    animation-delay: calc(30s / 8 * (8 - 5) * -1);
+}
+
+.item-seis {
+    animation-delay: calc(30s / 8 * (8 - 6) * -1);
+}
+
+.item-siete {
+    animation-delay: calc(30s / 8 * (8 - 7) * -1);
+}
+
+.item-ocho {
+    animation-delay: calc(30s / 8 * (8 - 8) * -1);
+}
+
+.main__div--fixed {
+    /* Botón fijo de Instagram */
+    width: 3.125rem;
+    height: 3.125rem;
+    padding: .5rem;
+    background-color: rgba(var(--rgba-blanco), 0.7);
+    /* Filtro borroso para el fondo, al igual que en el header */
+    backdrop-filter: blur(1.25rem);
+    border-radius: 100%;
+    position: fixed;
+    inset: auto 3.75rem 2.5rem auto;
+    z-index: 1;
+}
+
+.main__img--fixed {
+    height: 100%;
+}
+
+.main__div {
+    /* Primer bloque pag inicio */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: justify;
+    padding: 2.5rem;
+    gap: 5rem;
+}
+
+.main__div:nth-of-type(2) picture {
+    /* Cambios en la imagen del primer bloque de la pag inicio */
+    width: 40%;
+    /* Se le atribuye un aspect-ratio para que se respeten las dimensiones originales de la foto en todas las pantallas */
+    aspect-ratio: 3 / 4;
+    border-radius: 50px 50px 50px 0px;
+    box-shadow: -39px 29px 0px 5px rgb(117, 117, 255);
+}
+
+.main__div picture {
+    /* Foto del segundo bloque de la pag inicio */
+    display: block;
+    overflow: hidden;
+    /* Se le atribuye un aspect-ratio para que se respeten las dimensiones originales de la foto en todas las pantallas */
+    aspect-ratio: 3 / 2;
+    width: 45%;
+    border-radius: 50px 50px 0px 50px;
+    box-shadow: 39px 29px 0px 5px rgba(var(--rgba-sombras-fotos), 1);
+}
+
+.main__div img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.main__div section {
+    /* Contenedor padre de los textos de los bloques de la pag inicio */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2.1875rem;
+}
+
+.main__div button,
+.section__boton--proyectos button,
+.main__section--lightbox button {
+    /* Botones para redirigir a otras páginas */
+    height: 4em;
+    width: 9.375em;
+    font-size: 1.125em;
+    font-weight: 400;
+    background-color: rgba(var(--rgba-negro), 1);
+    color: rgba(var(--rgba-blanco), 1);
+    border: .0625rem solid rgba(var(--rgba-negro), 1);
+    cursor: pointer;
+    /* Transición para que el botón creza al hacer hover */
+    transition: transform .3s ease;
+}
+
+.main__div button:hover,
+.section__boton--proyectos button:hover,
+.main__section--lightbox button:hover {
+    /* Tamaño del botón al hacer hover */
+    transform: scale(1.1)
+}
+
+.main__section--iconos {
+    /* Sección de iconos svg de la pag inicio */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2.5rem;
+    gap: 1.875rem;
+}
+
+.main__div--iconos {
+    /* Cada una de las columnas del div */
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    background-color: var(--fondo-iconos);
+    /* Bordes asimétricos */
+    border-radius: 2.5rem 0rem 2.5rem 0rem;
+    padding: 2.5rem;
+    gap: 1.875rem;
+}
+
+.main__div--iconos section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: .9375rem;
+}
+
+.main__div--iconos svg {
+    width: 3.125rem;
+}
+
+.main__section--lightbox {
+    /* Bloque de la galería lightbox */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2.5rem;
+    gap: 1.875rem;
+}
+
+.main__div--lightbox {
+    /* Grid de la galería */
+    display: grid;
+    /* Las imágenes crean 3 columnas, cada una mide mínimo 12.5rem y se estira para llenar el espacio (1fr) */
+    grid-template-columns: repeat(3, minmax(12.5rem, 1fr));
+    width: 100%;
+    max-width: 93.75rem;
+    gap: 1.3rem;
+    padding: .9375rem;
+}
+
+.main__picture--lightbox {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.main__img--lightbox {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: .125rem solid rgba(var(--rgba-blanco), 1);
+    border-radius: .6875rem;
+    box-shadow: .5rem .5rem 1.3125rem var(--sombras-lightbox);
+    cursor: pointer;
+    /* Transición de tamaño al pasar el ratón por encima y al hacer click */
+    transition: all .4s ease;
+    display: block;
+}
+
+.main__img--lightbox:hover {
+    /* El tamaño de las imágenes del grid disminuye al hacer hover */
+    transform: scale(0.95);
+}
+
+.main__img--lightbox:active {
+    /* El tamaño de las imágenes del grid vuelve a su estado original tras hacer click */
+    transform: scale(1)
+}
+
+.lightbox {
+    /* Imagen grande que se abre al hacer click en una imagen del grid */
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    /* Fondo borroso oscurecido cuando se le da click a la imagen del grid */
+    background-color: rgba(var(--rgba-negro), 0.459);
+    backdrop-filter: blur(.3125rem);
+    /* Fija el lightbox de forma que ocupe toda la pantalla desde arriba a la izquierda */
+    position: fixed;
+    inset: 0 auto auto 0;
+    gap: .9375rem;
+    z-index: 2;
+    /* Opacidad nula para que no se vea mientras está inactivo */
+    opacity: 0;
+    /* Evita que se pueda hacer click en ningún elemento del lightbox mientras esté inactivo */
+    pointer-events: none;
+    transition: all .3s ease;
+}
+
+.lightbox.visible {
+    opacity: 1;
+    /* Se reactivan los clicks cuando está activo */
+    pointer-events: auto;
+}
+
+.main__button--close {
+    /* Botón para cerrar el lightbox */
+    width: 2rem;
+    background-color: transparent;
+    color: rgba(var(--rgba-blanco), 1);
+    /* Transición para el tamaño del botón */
+    transition: transform .5s ease;
+}
+
+.main__button--close:hover {
+    /* El botón se hace más pequeño al pasar el ratón por encima */
+    transform: scale(.95);
+}
+
+.main__button--close:active {
+    /* El botón vuelve a su tamaño original al hacer click en él */
+    transform: scale(1.1);
+}
+
+.main__img--grande {
+    /* Ancho máximo de la imagen del lightbox */
+    max-width: 70vw;
+    height: auto;
+    background-color: var(--fondo-img-grande-lightbox);
+    box-shadow: 0 0 21rem 0 rgba(var(--rgba-negro), .4);
+    border-radius: .625rem;
+    padding: .9375rem;
+}
+
+/* 4.- CAMBIOS EN LA PÁGINA 'SOBRE GRIBENIUK' */
+
+.main__div--citas {
+    /* Primera sección de la página con la cita */
+    height: calc(100vh - 110px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image:
+        linear-gradient(to bottom,
+            /* Empieza con el color de fondo de la página sólido desde el inicio hasta los 10px */
+            var(--color-fondo) 0%,
+            var(--color-fondo) 10px,
+            /* Se vuelve casi transparente para revelar la imagen a los 100px*/
+            rgba(var(--rgba-transp-cita), 0.2) 100px),
+        linear-gradient(to top,
+            /* El color sólido empieza abajo hasta los 10px y se vuelve transparente a los 100px*/
+            var(--color-fondo) 0%,
+            var(--color-fondo) 10px,
+            rgba(var(--rgba-transp-cita), 0.2) 100px),
+        url(../images/fondo_virgil_abloh.jpg);
+    /* Centramos la imagen de fondo en el centro del div */
+    background-size: cover;
+    background-position: center center;
+    padding: 3.125rem;
+    gap: 1.25rem;
+}
+
+.div__img--citas {
+    /* Imagen de las comillas de la cita */
+    width: 6.25rem;
+}
+
+blockquote {
+    text-align: center;
+    font-style: italic;
+    font-size: 2.8125em;
+}
+
+cite {
+    font-size: 1.5625em;
+    font-style: normal;
+}
+
+.main__section--gribeniuk {
+    /* Secciones de la página 'Sobre Gribeniuk' */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section__picture--gribeniuk {
+    /* Contenederos de las imágenes de cada sección de la página 'Sobre Gribeniuk' */
+    min-width: 10vh;
+    width: 20%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.section__img--gribeniuk {
+    /* Imágenes de cada sección de la pag 'Sobre Gribeniuk' */
+    height: 100%;
+    object-fit: cover;
+}
+
+.section__div--gribeniuk {
+    /* Bloques con los textos de cada sección */
+    width: auto;
+    max-width: 80%;
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    /* Hacemos que las palabras se separen por guiones cuando no quepan en el ancho */
+    hyphens: auto;
+    padding: 1.875rem;
+    gap: 1.25rem;
+}
+
+.animar-izquierda {
+    /* Animación para las imágenes situadas a la izquierda de la pantalla */
+    opacity: 0;
+    transform: translateX(-100px);
+    /* Viene desde la izquierda */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.animar-derecha {
+    /* Animación para las imágenes situadas a la derecha de la pantalla */
+    opacity: 0;
+    transform: translateX(100px);
+    /* Viene desde la derecha */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.aparecer {
+    /* Clase que añade JS al aparecer una imagen */
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* 5.- CAMBIOS EN LA PÁGINA 'PROYECTOS' */
+
+.main__section--proyectos {
+    /* Cuerpo de la página proyectos */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2.5rem;
+    gap: 2.5rem;
+}
+
+.section__div--proyectos {
+    /* Secciones de cada proyecto */
+    width: 90%;
+    height: auto;
+    /* Se respetan las dimensiones para cualquier pantalla */
+    aspect-ratio: 3/1;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(var(--rgba-blanco), 1);
+    border-radius: .625rem;
+    box-shadow: 0 0 1.75rem 0 rgba(var(--rgba-negro), .4);
+    /* Transición de aumento de sombra y tamaño */
+    transition: box-shadow .3s ease,
+        transform .3s ease;
+    cursor: pointer;
+    position: relative;
+    padding: .625rem;
+}
+
+.section__div--proyectos:hover {
+    /* El bloque aumenta de tamaño y su sombra al hacer hover */
+    box-shadow: 0 0 2.5rem 0 rgba(var(--rgba-negro), .6);
+    transform: scale(1.01);
+}
+
+.section__div--proyectos>picture {
+    /* Cambios en los contenedores de las imágenes de los bloques */
+    height: 100%;
+    overflow: hidden;
+}
+
+.section__div--proyectos img {
+    /* Imágenes de fondo de los bloques de proyectos */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: .625rem;
+    overflow: hidden;
+}
+
+.section__div--proyectos div {
+    /* Bloque de texto de cada tarjeta de proyecto */
+    width: 100%;
+    height: auto;
+    max-height: 50%;
+    display: flex;
+    flex-direction: column;
+    /* Se coloca por encima de la imagen como un pie de foto */
+    position: absolute;
+    inset: auto 0 0 0;
+    color: rgba(var(--rgba-negro), 1);
+    background-color: rgba(var(--rgba-blanco), 0.7);
+    backdrop-filter: blur(.625rem);
+    border-radius: 0rem 0rem .625rem .625rem;
+    padding: 1.25rem;
+    gap: .625rem;
+}
+
+.section__div--proyectos h3 {
+    /* Encabezados de las tarjetas de los proyectos */
+    font-size: 1.5em;
+    /* Transición de sombra de texto */
+    transition: text-shadow .2s ease-in-out;
+}
+
+.section__div--proyectos h3:hover {
+    /* El texto adquiere sombra al pasar el ratón por enicma */
+    text-shadow: .125rem .125rem .25rem rgba(var(--rgba-negro), 0.5);
+}
+
+.section__div--proyectos p {
+    /* Breves descripciones de los proyectos */
+    font-size: 1em;
+    text-align: justify;
+    hyphens: auto;
+}
+
+
+/* 6.- CAMBIOS EN LAS PÁGINAS 'ARTE EN PARED' Y 'PITCHPIPE' */
+
+.main__section--arte {
+    /* Primera sección de las páginas con vídeo */
+    display: flex;
+    justify-content: space-around;
+    padding: 2.5rem;
+    gap: 2.5rem;
+}
+
+.section__div--arte {
+    /* Bloque con el texto de la sección */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    gap: 1.25rem;
+}
+
+.section__div--video {
+    /* Contenedor del vídeo */
+    width: 50%;
+    /* Se respeta la dimensión 16:9 del vídeo en todas las pantallas */
+    aspect-ratio: 16 / 9;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.section__video--arte {
+    /* Vídeo de la sección */
+    width: 100%;
+    object-fit: cover;
+    border-radius: .625rem;
+    border: .3125rem solid rgba(var(--rgba-blanco), 1);
+    box-shadow: 0rem 0rem 1.75rem 0rem rgba(var(--rgba-negro), .4);
+}
+
+.section__artepared {
+    /* Sección de texto e imágenes de ambas páginas */
+    display: flex;
+    justify-content: space-around;
+    padding: 2.5rem;
+    gap: 1.875rem;
+}
+
+.section__artepared picture {
+    /* Contenedor de las imágenes */
+    width: 100%;
+}
+
+.section__artepared img {
+    /* Propiedades de las imágenes */
+    width: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    /* Bordes redondos y sombreado oscuro */
+    border-radius: .625rem;
+    box-shadow: 0rem 0rem 1.75rem 0rem rgba(0, 0, 0, .4);
+}
+
+.section__artepared div {
+    /* Bloque con los textos de cada sección */
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    gap: 1.25rem;
+}
+
+.section__boton--proyectos {
+    /* Sección del botón de contacto */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 2.5rem;
+}
+
+.section__boton--proyectos h2 {
+    /* Encabezado encima del botón de contacto centrado */
+    text-align: center;
+}
+
+.div--slider {
+    /* Sección del slider de la página */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.875rem;
+}
+
+.div__slider--container {
+    /* Contenedor del slider */
+    position: relative;
+    margin: auto;
+    width: 60%;
+}
+
+.slider {
+    display: none;
+    /* JS se encarga de darle un display */
+    width: 100%;
+    /* Animación de fusión al pasar de una imagen a otra */
+    animation: fade 1.5s;
+}
+
+.slider img {
+    /* Imágenes del slider */
+    width: 100%;
+    height: auto;
+    /* Proporción de la imagen a respetar */
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: .625rem;
+    box-shadow: 0rem 0rem 1.75rem 0rem rgba(var(--rgba-negro), .4);
+}
+
+@keyframes fade {
+
+    /* Animación de fusión */
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+
+.prev,
+.next {
+    /* Botones anterior y siguiente del slider*/
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 1rem;
+    color: black;
+    font-weight: bold;
+    font-size: 1.5em;
+    border-radius: 0rem .1875rem .1875rem 0rem;
+    user-select: none;
+    background-color: rgba(var(--rgba-negro), 0.3);
+}
+
+.next {
+    /* Posición del botón 'Siguiente imagen' */
+    right: 0;
+    border-radius: .1875rem 0rem 0rem .1875rem;
+}
+
+
+.slider__page {
+    /* Texto de paginación del slider */
+    color: rgba(var(--rgba-blanco), 1);
+    font-size: .75em;
+    padding: .5rem .75rem;
+    position: absolute;
+    top: 0;
+    background-color: rgba(var(--rgba-negro), 0.5);
+    border-radius: .5rem 0rem 0rem 0rem;
+}
+
+
+.div__slider--dots {
+    /* Div de los puntos indicadores del slider */
+    text-align: center;
+}
+
+.dot {
+    /* Puntos indicadores del slider */
+    cursor: pointer;
+    height: .75rem;
+    width: .75rem;
+    background-color: var(--puntos-slider);
+    border-radius: 50%;
+    display: inline-block;
+    /* Transición del color de los puntos al hacer hover */
+    transition: background-color 0.6s ease;
+}
+
+.active,
+.dot:hover {
+    /* Color de los puntos al hacer hover */
+    background-color: rgba(var(--rgba-azul), 1);
+}
+
+/* 7.- CAMBIOS EN LA PÁGINA 'CONTACTO' */
+
+.main__div--contacto {
+    /* Secciones de la página de 'Contacto' */
+    padding: 2.5rem;
+    display: flex;
+    justify-content: space-around;
+    gap: 1.25rem;
+}
+
+.main__section--contacto {
+    /* Texto de la primera sección de 'Contacto' */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2.1875rem;
+}
+
+.main__h2--contacto {
+    /* Encabezado centrado de las secciones de 'Contacto' */
+    text-align: center;
+}
+
+.main__p--contacto {
+    /* Texto de la primera sección de 'Contacto' */
+    font-size: 1.125em;
+    /* Interlineado del texto */
+    line-height: 1.8em;
+    text-align: justify;
+    hyphens: auto;
+}
+
+.main__ul--contacto {
+    /* Lista no ordenada del texto de la primera sección */
+    display: flex;
+    flex-direction: column;
+    gap: .625rem;
+}
+
+.main__li--contacto {
+    /* Elementos de la lista no ordenada */
+    display: flex;
+    gap: .625rem;
+    /* Sin estilo de lista */
+    list-style: none;
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+.main__svg--contacto {
+    /* Estilo de los íconos de la lista no ordenada */
+    width: 1.25rem;
+    align-items: center;
+}
+
+.main__div--contacto picture {
+    /* Contenedor de la foto retrato de 'Contacto' */
+    width: auto;
+    height: 100%;
+}
+
+.main__div--contacto img {
+    /* Imagen retrato */
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    /* Línea decorativa debajo de la imagen */
+    border-bottom: .3125rem solid var(--linea-retrato-contacto);
+}
+
+form {
+    /* Formulario de contacto */
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.main__div--form {
+    /* Contenedor del formulario */
+    border-bottom: .0625rem solid rgba(var(--rgba-azul), 1);
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.3em;
+    padding: .5625rem 0rem 1.5rem 0rem;
+    display: flex;
+    flex-direction: column;
+    gap: .625rem;
+}
+
+input,
+textarea {
+    /* Inputs y textarea del formulario */
+    font-family: "Open Sans", sans-serif;
+    font-size: .875em;
+    padding: .625rem;
+    background-color: transparent;
+    font-size: 0.9em;
+}
+
+input:focus,
+textarea:focus {
+    /* Como se ven los inputs o textarea cuando haces focus en ellos */
+    border: none;
+    outline: none;
+}
+
+.form__button {
+    /* Botón para enviar el formulario */
+    height: 3.125rem;
+    background-color: var(--boton-form);
+    color: rgba(var(--rgba-blanco), 1);
+    font-weight: bold;
+    cursor: pointer;
+    /* Transición del botón cuando pasa el ratón por encima */
+    transition: background-color .3s ease, color .3s ease;
+}
+
+.form__button:hover {
+    /* Cambios en el color y fondo del botón cuando pasa el ratón por encima */
+    background-color: var(--txt-boton-form-hover);
+    color: var(--boton-form);
+}
+
+iframe {
+    /* Mapa de localización de la página 'Contacto' */
+    width: 50%;
+    height: auto;
+    box-shadow: 0rem 0rem 1.75rem 0rem rgba(var(--rgba-negro), .4);
+    min-height: 50vh;
+}
+
+/* 8.- CAMBIOS EN LA PÁGINA 'POLÍTICAS DE PRIVACIDAD' */
+
+article {
+    /* Cuerpo de la página de 'Políticas de privacidad' */
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    margin: 6.25rem;
+}
+
+article h1 {
+    /* Encabezado 1 de la página */
+    font-size: 2.5em;
+    text-align: center;
+}
+
+article section {
+    /* Secciones de la página */
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+article p {
+    /* Texto base de la página */
+    font-size: 1.125em;
+    line-height: 1.4em;
+    text-align: justify;
+    hyphens: auto;
+}
+
+article ul {
+    /* Listas desordenadas de la página */
+    display: flex;
+    flex-direction: column;
+    gap: .625rem;
+    padding: 0rem 0rem 0rem 1.25rem;
+}
+
+/* 9.- RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+    /* --- PÁGINAS 'ARTE EN PARED' Y 'PITCHPIPE' --- */
+    .main__section--arte {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section__div--video {
+        order: -1;
+    }
+
+    .section__div--arte,
+    .section__div--video {
+        width: 90%;
+    }
+
+    .section__artepared {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section__artepared picture {
+        width: 80%;
+        order: 1;
+    }
+}
+
+@media (max-width: 960px) {
+
+    /* --- PÁGINA 'PROYECTOS' --- */
+    .section__div--proyectos h3 {
+        font-size: 1.2em;
+    }
+
+    .section__div--proyectos p {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 900px) {
+
+    /* --- PÁGINA DE INICIO --- */
+    .main__h1--fondo {
+        font-size: 2.5em;
+    }
+
+    .main__div--fixed {
+        display: none;
+    }
+
+    .main__div {
+        flex-wrap: wrap;
+    }
+
+    .main__div section {
+        width: 90%;
+    }
+
+    .main__div picture {
+        width: 70%;
+        border-radius: 30px 30px 0px 30px;
+        -webkit-box-shadow: 29px 19px 0px 5px rgb(117, 117, 255);
+        box-shadow: 29px 19px 0px 5px rgb(117, 117, 255);
+    }
+
+    .main__div:nth-of-type(2) picture {
+        width: 70%;
+        border-radius: 30px 30px 30px 0px;
+        -webkit-box-shadow: -29px 19px 0px 5px rgb(117, 117, 255);
+        box-shadow: -29px 19px 0px 5px rgb(117, 117, 255);
+    }
+
+    .main__div--iconos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main__div--lightbox {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* --- PÁGINA DE CONTACTO --- */
+    .main__div--contacto {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main__section--contacto,
+    iframe {
+        width: 90%;
+    }
+
+    .main__li--contacto {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main__p--li {
+        font-size: 1em;
+    }
+
+    .main__section--form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* --- SLIDER GENERAL --- */
+    .div__slider--container {
+        width: 95%;
+    }
+}
+
+@media (max-width: 700px) {
+
+    /* --- HEADER Y FOOTER --- */
+    .header__div {
+        /* El header se convierte en un grid para ajustarse al tamaño de la pantalla */
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        gap: .625rem;
+        align-items: center;
+        width: 100%;
+    }
+
+    .header__button--mobile {
+        /* Aparece el botón del menú lateral */
+        display: block;
+        justify-self: start;
+    }
+
+    .header__a {
+        /* El logotipo se centra en el header */
+        justify-self: center;
+        display: flex;
+    }
+
+    .header__img {
+        /* Se reajusta el tamaño del logotipo */
+        width: 7.5rem;
+    }
+
+    .header__nav {
+        /* El nav del header se mueve hasta el final */
+        justify-self: end;
+        display: flex;
+    }
+
+    .header__nav .header__div--nav:nth-child(1),
+    .header__nav .header__div--nav:nth-child(2) {
+        /* Se desactivan los enlaces 'Sobre Gribeniuk' y 'Proyectos' del header */
+        display: none;
+    }
+
+    footer {
+        /* Se reajusta el tamaño del texto del footer */
+        font-size: 0.8em;
+    }
+
+    .footer__div--top {
+        /* El bloque superior del footer */
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 1.25rem;
+        gap: 1.25rem;
+    }
+
+    .footer__div--links {
+        /* El div de los links se mueve una posición atrás de su original en el flexbox y aumenta su ancho al 100% */
+        width: 100%;
+        order: -1;
+    }
+
+    .footer__div--bottom {
+        /* El div inferior centra su texto */
+        text-align: center;
+    }
+
+    /* --- PÁGINA DE INICIO --- */
+    .main__div--lightbox {
+        grid-template-columns: 1fr;
+    }
+
+    /* --- PÁGINA 'POLÍTICAS DE PRIVACIDAD' --- */
+    article {
+        margin: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* --- PÁGINA 'SOBRE GRIBENIUK' --- */
+    .main__section--gribeniuk {
+        flex-direction: column;
+        padding: 0rem 0rem 1.25rem 0rem;
+        gap: .625rem;
+    }
+
+    .section__picture--gribeniuk {
+        width: 80%;
+        height: 80vh;
+    }
+
+    .section__div--gribeniuk {
+        max-width: 100%;
+        padding: 1.875rem;
+    }
+
+    .main__section--gribeniuk:nth-of-type(2) picture {
+        order: 1;
+    }
+
+    /* --- PÁGINA 'PROYECTOS' --- */
+    .section__div--proyectos {
+        aspect-ratio: 4/3;
+    }
+
+    .section__div--proyectos h3 {
+        font-size: 0.9em;
+    }
+
+    .section__div--proyectos p {
+        font-size: 0.7em;
+    }
+}
+
+@media (max-width:530px) {
+
+    /* --- GENERAL / HEADER --- */
+    .star {
+        /* La estrella del primer encabezado del inicio de la pag inicial desaparece */
+        display: none;
+    }
+
+    .header__div--nav:nth-child(3),
+    .contacto {
+        /* El nav del header desaparece */
+        display: none;
+    }
+
+    .main__h1--fondo {
+        /* El encabezado 1 de la pag inicial disminuye su tamaño */
+        height: 60vh;
+    }
+}

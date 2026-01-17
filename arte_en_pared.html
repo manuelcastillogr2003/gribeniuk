@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Arte en Pared | Gribeniuk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg" href="images/logo.svg">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <script src="js/main.js" defer></script>
+    <!-- Meta tags de las tipografías usadas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Stack+Sans+Notch:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta name="description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gribeniuk.es/">
+    <meta property="og:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="og:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="og:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gribeniuk.es/">
+    <meta property="twitter:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="twitter:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="twitter:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+</head>
+
+<body>
+    <!-- Header y nav de la página -->
+    <header class="'header">
+        <div class="header__div">
+            <!-- Menú hamburguesa que aparecerá solo en pantallas pequeñas -->
+            <button class="header__button--mobile" aria-label="Abrir menú">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+            <!-- Logotipo del sitio -->
+            <a class="header__a" title="Inicio" href="index.html">
+                <img class="header__img" src="images/logotipo_negro.svg" alt="Logotipo 'gribeniuk' en color negro">
+            </a>
+            <!-- Menú de navegación con las secciones principales -->
+            <nav class="header__nav">
+                <div class="header__div--nav"><a class="header__a--nav" title="Sobre Gribeniuk"
+                        href="sobre_gribeniuk.html">Sobre "Gribeniuk"</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav" title="Proyectos"
+                        href="proyectos.html">Proyectos</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav contacto" title="Contacto"
+                        href="contacto.html">Contacto</a></div>
+            </nav>
+        </div>
+    </header>
+    <main><!-- Menú lateral en móviles -->
+        <aside class="main__aside--mobile">
+            <nav>
+                <div class="aside__div--mobile">
+                    <a class="aside__a--mobile" href="index.html" title="Página de inicio">
+                        <img loading="lazy" class="aside__img--mobile" src="images/logotipo_negro.svg"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                    <!-- Botón para cerrar el menú lateral -->
+                    <button class="aside__button--close" aria-label="Cerrar menú lateral"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                            fill="blue" class="bi bi-x-lg" viewBox="0 0 16 16">
+                            <path
+                                d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <!-- Menú de navegación en móvil -->
+                <ul class="main__nav--mobile">
+                    <li class="main__li--mobile"><a href="sobre_gribeniuk.html" title="Sobre 'Gribeniuk'">Sobre
+                            Gribeniuk</a></li>
+                    <li class="main__li--mobile"><a href="proyectos.html" title="Proyectos">Proyectos</a>
+                        <!-- Submenú de proyectos -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a href="arte_en_pared.html" title="Página del proyecto 'Arte en Pared'">'Arte en Pared'</a></li>
+                            <li class="main__li--mobile"><a href="pitchpipe.html" title="Página del proyecto 'Pitchpipe'">'Pitchpipe'</a></li>
+                        </ul>
+                    </li>
+                    <li class="main__li--mobile"><a href="contacto.html" title="Página de contacto">Contacto</a></li>
+                    <li class="main__li--mobile"><a href="#redesSociales" title="Redes sociales">Redes sociales</a>
+                        <!-- Submenú de redes sociales -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a
+                                    href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/"
+                                    target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a></li>
+                            <li class="main__li--mobile"><a href="https://www.instagram.com/manuelcsgr" target="_blank"
+                                    rel="noopener noreferrer" title="Instagram">Instagram</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                                    target="_blank" rel="noopener noreferrer" title="Facebook">Facebook</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                                    rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- Primera sección con un pequeño resumen del proyecto 'Arte en Pared' -->
+        <section class="main__section--arte">
+            <div class="section__div--arte">
+                <h2 class="section__h2--arte">Arte en Pared. Tienda ficticia de pósters artesanales.</h2>
+                <p>Arte en Pared nace con la vocación de democratizar el talento local, transformando espacios
+                    cotidianos a través de una gráfica cuidada y accesible. Con una filosofía visual marcada por la
+                    creatividad y la calidez, su presencia digital exigía un equilibrio perfecto entre funcionalidad y
+                    estética. Para este proyecto desarrollé una plataforma web hecha completamente a medida, concebida
+                    como un lienzo digital silencioso que cede todo el protagonismo a la obra expuesta.</p>
+            </div>
+            <!-- Vídeo con la pantalla de inicio de la página 'Arte en Pared' -->
+            <div class="section__div--video">
+                <video controls preload="none" poster="images/fondo_inicio_artepared.jpg" class="section__video--arte">
+                    <source src="images/video_arte_en_pared.webm" type="video/webm">
+                    <source src="images/video_arte_en_pared.mp4" type="video/mp4">
+                    Tu navegador no soporta la etiqueta de video.
+                </video>
+            </div>
+        </section>
+        <!-- Slider con imágenes de la web -->
+        <div class="div--slider">
+            <h2>Algunas imágenes de la web</h2>
+            <!-- Contenedor principal del slider -->
+            <div class="div__slider--container">
+                <!-- Primera imagen del slider -->
+                <div class="slider">
+                    <div class="slider__page">1 / 4</div>
+                    <picture>
+                        <source srcset="images/item_left_cuatro.webp" type="image/webp">
+                        <img loading="lazy" src="images/item_left_cuatro.jpg" alt="Imagen 1">
+                    </picture>
+                </div>
+                <!-- Segunda imagen del slider -->
+                <div class="slider">
+                    <div class="slider__page">2 / 4</div>
+                    <picture>
+                        <source srcset="images/item_right_siete.webp" type="image/webp">
+                        <img loading="lazy" src="images/item_right_siete.jpg" alt="Imagen 2">
+                    </picture>
+                </div>
+                <!-- Tercera imagen del slider -->
+                <div class="slider">
+                    <div class="slider__page">3 / 4</div>
+                    <picture>
+                        <source srcset="images/item_right_uno.webp" type="image/webp">
+                        <img loading="lazy" src="images/item_right_uno.jpg" alt="Imagen 3">
+                    </picture>
+                </div>
+                <!-- Cuarta imagen del slider -->
+                <div class="slider">
+                    <div class="slider__page">4 / 4</div>
+                    <picture>
+                        <source srcset="images/item_left_siete.webp" type="image/webp">
+                        <img loading="lazy" src="images/item_left_siete.jpg" alt="Imagen 4">
+                    </picture>
+                </div>
+                <!-- Botones de anterior y siguiente imagen -->
+                <a class="prev" title="Imagen anterior">&#10094;</a>
+                <a class="next" title="Siguiente imagen">&#10095;</a>
+            </div>
+            <!-- Círculos para indicar en qué imagen te encuentras y para ir a otra -->
+            <div class="div__slider--dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+        <!-- Primera sección de la página hablando del proyecto a fondo -->
+        <section class="section__artepared">
+            <!-- Primera imagen del carrusel de la web 'Arte en Pared' -->
+            <picture>
+                <source srcset="images/item_right_siete.webp" type="image/webp">
+                <img loading="lazy" src="images/item_right_siete.jpg"
+                    alt="Captura de pantalla del carrusel de la web 'Arte en Pared' con posters de los años 60's y 70's de estilo pop art.">
+            </picture>
+            <!-- Div contenedor de los textos -->
+            <div>
+                <h2>Objetivos de la nueva identidad digital</h2>
+                <p>El propósito del proyecto era construir una web artesanal, sin dependencias externas, que sirviera
+                    como herramienta de venta y portafolio artístico. La prioridad fue crear una arquitectura de
+                    información clara que guiase al usuario desde el descubrimiento hasta el contacto sin fricciones.
+                </p>
+                <p>A nivel técnico, se ha priorizado la experiencia en dispositivos móviles y la
+                    optimización del rendimiento. Al prescindir de librerías pesadas, se ha logrado una navegación
+                    instantánea y fluida que proyecta la profesionalidad del negocio en cada interacción.</p>
+            </div>
+        </section>
+<!-- Segunda sección hablando del proyecto -->
+        <section class="section__artepared">
+            <!-- Div contenedor de los texto de la sección -->
+            <div>
+                <h2>Navegación intuitiva y sin errores</h2>
+                <p>Más allá de la estética, la web está construida para ser útil. Creamos un sistema de navegación claro
+                    que guía al visitante por las diferentes secciones de forma natural.
+                </p>
+                <p>Además, simplificamos el proceso de contacto. El formulario incluye ayudas automáticas que revisan
+                    que los datos sean correctos mientras se escriben, facilitando así los encargos personalizados y
+                    asegurando que la comunicación entre el artista y el cliente sea rápida y eficaz.</p>
+            </div>
+            <!-- Segunda imagen con una captura de pantalla de la página 'Sobre nosotros' -->
+            <picture>
+                <source srcset="images/sobre_artepared.webp" type="image/webp">
+                <img loading="lazy" src="images/sobre_artepared.jpg"
+                    alt="Captura de pantalla del carrusel de la web 'Arte en Pared' con posters de los años 60's y 70's de estilo pop art.">
+            </picture>
+        </section>
+        <!-- Sección con un mensaje y botón para incitar al lector a contactar -->
+        <section class="section__boton--proyectos">
+            <h2>¿Te interesa lo que ves?</h2>
+            <button id="botonContacto" aria-label="Ir a página de contacto">CONTACTA CONMIGO</button>
+        </section>
+    </main>
+
+    <!-- Footer de la página -->
+    <footer>
+        <!-- Bloque superior del footer -->
+        <div class="footer__div--top">
+            <!-- Información relacionada con temas legales -->
+            <div class="footer__div--policy">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html" title="Avisos legales">Avisos
+                            legales</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de privacidad">Política de privacidad</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de cookies">Política de cookies</a></li>
+                </ul>
+            </div>
+            <!-- Links a redes sociales -->
+            <div class="footer__div--links">
+                <div class="footer__div--logo">
+                    <a class="footer__a" title="Inicio" href="index.html">
+                        <img class="footer__logo" src="images/logotipo_blanco.svg" loading="lazy"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                </div>
+                <div class="footer__div-social">
+                    <!-- Link a Instagram -->
+                    <div class="footer__div--instagram">
+                        <a href="https://www.instagram.com/manuelcsgr" target="_blank" rel="noopener noreferrer"
+                            title="Instagram">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/instagram.svg"
+                                    alt="Enlace al instagram personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a Facebook -->
+                    <div class="footer__div--facebook">
+                        <a href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                            target="_blank" rel="noopener noreferrer" title="Facebook">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/facebook.svg"
+                                    alt="Enlace al Facebook personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a LinkedIn -->
+                    <div class="footer__div--linkedin">
+                        <a href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/linkedin.svg"
+                                    alt="Enlace al LinkedIn personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a GitHub -->
+                    <div class="footer__div--github">
+                        <a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                            rel="noopener noreferrer" title="GitHub">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/github.svg"
+                                    alt="Enlace al GitHub personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Otra información de interés -->
+            <div class="footer__div--contact">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="sobre_gribeniuk.html" title="Gribeniuk">Gribeniuk</a></li>
+                    <li class="footer__li--top"><a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025"
+                            target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                    <li class="footer__li--top"><a href="contacto.html" title="Contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Bloque inferior del footer -->
+        <div class="footer__div--bottom">
+            <p>&copy; Gribeniuk | Manuel Castillo Gribeniuk | manuelcastillogr2003@gmail.com</p>
+        </div>
+    </footer>
+</body>
+
+</html>

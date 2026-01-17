@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="182mm"
+   height="36mm"
+   viewBox="0 0 182 36"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   sodipodi:docname="logotipo_negro.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.46769781"
+     inkscape:cx="260.85219"
+     inkscape:cy="51.315186"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2">
+    <filter
+       inkscape:label="Pixellize"
+       style="color-interpolation-filters:sRGB"
+       inkscape:menu-tooltip="Reduce or remove antialiasing around shapes"
+       inkscape:menu="Pixel Tools"
+       height="1"
+       width="1"
+       y="0"
+       x="0"
+       id="filter395">
+      <feTurbulence
+         seed="50"
+         type="fractalNoise"
+         baseFrequency="1"
+         numOctaves="3"
+         result="result1"
+         id="feTurbulence377" />
+      <feColorMatrix
+         type="luminanceToAlpha"
+         in="SourceGraphic"
+         result="result0"
+         id="feColorMatrix379" />
+      <feColorMatrix
+         result="result2"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.5 0 "
+         id="feColorMatrix381" />
+      <feComposite
+         result="result3"
+         operator="over"
+         in="result1"
+         in2="result2"
+         id="feComposite383" />
+      <feColorMatrix
+         result="result91"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 5 -3.2"
+         id="feColorMatrix385" />
+      <feComposite
+         in2="result91"
+         operator="arithmetic"
+         k1="1.5"
+         result="result93"
+         id="feComposite387"
+         k2="0"
+         k3="0"
+         k4="0" />
+      <feComposite
+         in2="result93"
+         in="SourceGraphic"
+         operator="out"
+         result="result4"
+         id="feComposite389" />
+      <feComposite
+         in2="result4"
+         operator="arithmetic"
+         k2="0.5"
+         k1="1"
+         id="feComposite391"
+         k3="0"
+         k4="0" />
+      <feDisplacementMap
+         scale="15"
+         xChannelSelector="R"
+         yChannelSelector="A"
+         in2="result1"
+         result="fbSourceGraphic"
+         id="feDisplacementMap393" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix405" />
+      <feColorMatrix
+         id="feColorMatrix407"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1000 -500 "
+         in="fbSourceGraphic" />
+    </filter>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Capa 2" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       aria-label="gribeniuk"
+       transform="matrix(1.0536233,-0.00103247,-0.14860602,0.94925144,0,0)"
+       id="text63-7"
+       style="font-size:36.7294px;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic';stroke-width:3.06078"
+       inkscape:transform-center-x="5.573844"
+       inkscape:transform-center-y="1.8227664">
+      <path
+         d="m 23.392479,9.9090624 h 4.788452 L 26.046752,25.529818 q -0.627699,4.627044 -1.291268,6.133523 -1.040188,2.331456 -3.497184,3.85587 -2.456996,1.542348 -6.169391,1.542348 -3.084696,0 -5.3802835,-1.201597 Q 7.4309722,34.6763 6.3011127,32.793201 l 4.1069493,-2.152114 q 1.847231,1.954837 4.806387,1.954837 1.72169,0 2.97709,-0.6277 1.255399,-0.6277 1.954836,-1.703756 0.699437,-1.058123 0.986385,-3.156433 -2.60047,2.313521 -5.900377,2.313521 -2.295588,0 -4.250424,-1.147793 -1.9369018,-1.165728 -3.048827,-3.264039 -1.1119253,-2.09831 -1.1119253,-4.662912 0,-2.887419 1.4526765,-5.416152 1.4526765,-2.546667 3.9455408,-4.035212 2.510799,-1.4885454 5.236809,-1.4885454 1.649954,0 2.995025,0.6456344 1.345071,0.645634 2.636339,2.170047 z m -5.685166,4.0172786 q -2.60047,0 -4.393898,1.829296 -1.775493,1.829296 -1.775493,4.501504 0,2.170047 1.327136,3.479249 1.327137,1.309203 3.550987,1.309203 1.667888,0 3.084696,-0.807043 1.416808,-0.807042 2.241785,-2.313522 0.824977,-1.506479 0.824977,-3.246104 0,-2.044507 -1.363006,-3.389578 -1.363005,-1.363005 -3.497184,-1.363005 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4215" />
+      <path
+         d="m 32.252012,9.9090624 h 4.268358 l -0.340751,2.6542726 q 1.918967,-3.1564324 4.609109,-3.1564324 0.645634,0 1.345071,0.3407513 L 40.412108,14.069815 Q 39.87408,13.908406 39.623,13.908406 q -1.380939,0 -2.47493,1.63202 -1.076057,1.614085 -1.703757,6.546011 l -0.932582,7.335119 h -4.806387 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4217" />
+      <path
+         d="m 47.549951,1.9283088 q 1.219531,0 2.080376,0.8787796 0.87878,0.8608454 0.87878,2.0803762 0,1.2195309 -0.87878,2.0983105 -0.860845,0.8608454 -2.080376,0.8608454 -1.219531,0 -2.098311,-0.8608454 -0.860845,-0.8787796 -0.860845,-2.0983105 0,-1.2195308 0.860845,-2.0803762 0.87878,-0.8787796 2.098311,-0.8787796 z m -2.97709,7.9807536 H 49.30751 L 46.689106,29.421556 h -4.770518 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4219" />
+      <path
+         d="M 56.1046,29.421556 H 51.316148 L 54.8492,2.3766658 h 4.73465 l -1.2554,9.6307072 q 1.560283,-1.470611 2.905353,-2.0265735 1.363005,-0.5738969 3.048828,-0.5738969 3.873804,0 6.151457,2.8515504 2.295587,2.85155 2.295587,6.617748 0,2.887419 -1.452676,5.505823 -1.452677,2.618405 -3.909673,4.089016 -2.439061,1.452676 -5.093335,1.452676 -1.811362,0 -3.335775,-0.824977 -1.50648,-0.824976 -2.474931,-2.403193 z m 7.066105,-15.76423 q -1.757559,0 -3.066761,0.807043 -1.309202,0.789108 -2.205916,2.47493 -0.87878,1.685822 -0.87878,3.443382 0,2.313521 1.327137,3.730329 1.34507,1.398874 3.533052,1.398874 2.546668,0 4.322161,-1.883099 1.775494,-1.883099 1.775494,-4.860189 0,-2.295588 -1.345071,-3.694462 -1.345071,-1.416808 -3.461316,-1.416808 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4221" />
+      <path
+         d="m 90.23353,23.700522 4.214555,2.187982 q -1.416808,1.865165 -3.766198,2.959156 -2.331456,1.076056 -5.183007,1.076056 -4.465635,0 -7.048171,-2.510799 -2.564601,-2.510798 -2.564601,-6.671551 0,-4.752583 3.210235,-8.034556 3.22817,-3.2999074 7.783477,-3.2999074 2.743944,0 4.878123,1.2015964 2.152114,1.201597 3.389579,3.497184 1.237465,2.295588 1.237465,4.98573 0,0.842911 -0.179343,1.97277 H 80.638691 q 0.07174,2.026573 1.327137,3.22817 1.273333,1.201597 3.497184,1.201597 2.690141,0 4.770518,-1.793428 z m 1.219531,-6.151457 q -0.538029,-1.793428 -1.793428,-2.708076 -1.2554,-0.932583 -3.030893,-0.932583 -1.757559,0 -3.174367,0.950517 -1.416808,0.950517 -2.152114,2.690142 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4223" />
+      <path
+         d="m 101.76527,9.9090624 h 4.77052 l -0.28695,1.9727706 q 2.74395,-2.4749304 5.7031,-2.4749304 2.52874,0 4.14282,1.6140854 1.61409,1.59615 1.61409,4.035212 0,1.147794 -0.30489,3.425447 l -1.45267,10.939909 h -4.75259 l 1.41681,-10.670895 q 0.21521,-1.649953 0.21521,-2.47493 0,-1.183662 -0.6815,-1.811362 -0.66357,-0.645634 -1.90103,-0.645634 -1.2016,0 -2.4032,0.842911 -1.20159,0.824977 -1.84723,2.313522 -0.64563,1.470611 -1.18366,5.541692 l -0.91465,6.904696 h -4.770516 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4225" />
+      <path
+         d="m 126.15589,1.9283088 q 1.21953,0 2.08038,0.8787796 0.87878,0.8608454 0.87878,2.0803762 0,1.2195309 -0.87878,2.0983105 -0.86085,0.8608454 -2.08038,0.8608454 -1.21953,0 -2.09831,-0.8608454 -0.86084,-0.8787796 -0.86084,-2.0983105 0,-1.2195308 0.86084,-2.0803762 0.87878,-0.8787796 2.09831,-0.8787796 z m -2.97709,7.9807536 h 4.73465 l -2.6184,19.5124936 h -4.77052 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4227" />
+      <path
+         d="m 132.6481,9.9090624 h 4.73465 l -1.30921,9.9714586 q -0.21521,1.649953 -0.21521,2.47493 0,1.291268 0.89672,2.170048 0.89671,0.878779 2.33145,0.878779 1.84723,0 2.83362,-1.129859 1.00432,-1.12986 1.47061,-4.591175 l 1.34507,-9.7741816 h 4.73465 l -1.41681,10.4915526 q -0.48423,3.550987 -1.63202,5.505823 -1.12986,1.936902 -3.01296,2.97709 -1.8831,1.040188 -4.42976,1.040188 -3.58686,0 -5.7031,-2.062442 -2.11625,-2.080376 -2.11625,-5.362349 0,-2.008639 0.44836,-5.165072 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4229" />
+      <path
+         d="m 155.60397,2.3766658 h 4.71672 l -1.91897,14.3294882 7.71174,-6.7970916 h 6.56395 l -9.86386,8.6981246 8.62639,10.814369 h -5.73897 l -7.71174,-9.612772 -1.27333,9.612772 h -4.69878 z"
+         style="font-style:italic;font-weight:bold;-inkscape-font-specification:'Century Gothic, Bold Italic'"
+         id="path4231" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;fill:#000000;stroke-width:0.264583"
+       x="-19.234285"
+       y="56.571426"
+       id="text117"><tspan
+         sodipodi:role="line"
+         id="tspan115"
+         style="stroke-width:0.264583"
+         x="-19.234285"
+         y="56.571426" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:Impact;-inkscape-font-specification:Impact;fill:#000000;stroke-width:0.264583"
+       x="227.7"
+       y="42.994286"
+       id="text279"><tspan
+         sodipodi:role="line"
+         id="tspan277"
+         style="stroke-width:0.264583"
+         x="227.7"
+         y="42.994286" /></text>
+  </g>
+</svg>

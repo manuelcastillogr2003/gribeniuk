@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Contacto | Gribeniuk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg" href="images/logo.svg">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <script src="js/main.js" defer></script>
+    <!-- Preload de la imagen de retrato -->
+    <link rel="preload" as="image" href="images/retrato_manuel_castillo.webp" type="image/webp">
+    <!-- Meta tags de las tipografías usadas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Stack+Sans+Notch:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta name="description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gribeniuk.es/">
+    <meta property="og:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="og:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="og:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gribeniuk.es/">
+    <meta property="twitter:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="twitter:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="twitter:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+</head>
+
+<body>
+    <!-- Header y nav de la página -->
+    <header class="'header">
+        <div class="header__div">
+            <!-- Menú hamburguesa que aparecerá solo en pantallas pequeñas -->
+            <button class="header__button--mobile" aria-label="Abrir menú">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+            <!-- Logotipo del sitio -->
+            <a class="header__a" title="Inicio" href="index.html">
+                <img class="header__img" src="images/logotipo_negro.svg" alt="Logotipo 'gribeniuk' en color negro">
+            </a>
+            <!-- Menú de navegación con las secciones principales -->
+            <nav class="header__nav">
+                <div class="header__div--nav"><a class="header__a--nav" title="Sobre Gribeniuk"
+                        href="sobre_gribeniuk.html">Sobre "Gribeniuk"</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav" title="Proyectos"
+                        href="proyectos.html">Proyectos</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav contacto" title="Contacto"
+                        href="contacto.html">Contacto</a></div>
+            </nav>
+        </div>
+    </header>
+
+    <main><!-- Menú lateral en móviles -->
+        <aside class="main__aside--mobile">
+            <nav>
+                <div class="aside__div--mobile">
+                    <a class="aside__a--mobile" href="index.html" title="Página de inicio">
+                        <img loading="lazy" class="aside__img--mobile" src="images/logotipo_negro.svg"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                    <!-- Botón para cerrar el menú lateral -->
+                    <button class="aside__button--close" aria-label="Cerrar menú lateral"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                            fill="blue" class="bi bi-x-lg" viewBox="0 0 16 16">
+                            <path
+                                d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <!-- Menú de navegación en móvil -->
+                <ul class="main__nav--mobile">
+                    <li class="main__li--mobile"><a href="sobre_gribeniuk.html" title="Sobre 'Gribeniuk'">Sobre
+                            Gribeniuk</a></li>
+                    <li class="main__li--mobile"><a href="proyectos.html" title="Proyectos">Proyectos</a>
+                        <!-- Submenú de proyectos -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a href="arte_en_pared.html" title="Página del proyecto 'Arte en Pared'">'Arte en Pared'</a></li>
+                            <li class="main__li--mobile"><a href="pitchpipe.html" title="Página del proyecto 'Pitchpipe'">'Pitchpipe'</a></li>
+                        </ul>
+                    </li>
+                    <li class="main__li--mobile"><a href="contacto.html" title="Página de contacto">Contacto</a></li>
+                    <li class="main__li--mobile"><a href="#redesSociales" title="Redes sociales">Redes sociales</a>
+                        <!-- Submenú de redes sociales -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a
+                                    href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/"
+                                    target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a></li>
+                            <li class="main__li--mobile"><a href="https://www.instagram.com/manuelcsgr" target="_blank"
+                                    rel="noopener noreferrer" title="Instagram">Instagram</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                                    target="_blank" rel="noopener noreferrer" title="Facebook">Facebook</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                                    rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- Bloque con información personal y mensaje para incitar a contactar -->
+        <div class="main__div--contacto">
+            <!-- Sección con el texto de información personal -->
+            <section class="main__section--contacto">
+                <h2 class="main__h2--contacto">Contacta y digitaliza tu negocio.</h2>
+                <!-- Lista no ordenada con svg y su respectiva info de contacto -->
+                <ul class="main__ul--contacto">
+                    <!-- Dirección -->
+                    <li class="main__li--contacto">
+                        <svg class="main__svg--contacto" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6" />
+                        </svg>
+                        <p class="main__p--li">Sevilla, España.</p>
+                    </li>
+                    <!-- Teléfono -->
+                    <li class="main__li--contacto">
+                        <svg class="main__svg--contacto" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                        </svg>
+                        <p class="main__p--li">+34 685 41 26 11</p>
+                    </li>
+                    <!-- Correo electrónico -->
+                    <li class="main__li--contacto">
+                        <svg class="main__svg--contacto" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z" />
+                        </svg>
+                        <p class="main__p--li">manuelcastillogr2003@gmail.com</p>
+                    </li>
+                    <li class="main__li--contacto"></li>
+                </ul>
+                <p class="main__p--contacto">Más allá de este portafolio, soy un desarrollador curioso y comprometido.
+                    Soy Manuel Castillo. Me
+                    gusta conocer a las personas detrás de las marcas y explorar sinergias sin presiones. Si te gusta lo
+                    que ves en Gribeniuk y crees que mi perfil podría encajar en vuestra cultura,
+                    estaré encantado de recibir tu mensaje y ampliar nuestra red de contactos.</p>
+            </section>
+            <!-- Imagen personal con fondo -->
+            <picture>
+                <source srcset=images/retrato_manuel_castillo.webp type="image/webp">
+                <img loading="lazy" src="images/retrato_manuel_castillo.jpg"
+                    alt="Retrato de Manuel Castillo vestido con traje con un fondo gradiente azul">
+            </picture>
+        </div>
+        <div class="main__div--contacto">
+            <!-- Formulario de contacto -->
+            <section class="main__section--form">
+                <h2>Formulario de contacto</h2>
+                <form class="form" id="contactForm" action="#" method="POST" enctype="multipart/form-data">
+                    <!-- Nombre del usuario -->
+                    <div class="main__div--form">
+                        <label for="nombre" class="formulario__label">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" class="formulario__input" placeholder="Nombre*"
+                            required>
+                    </div>
+                    <!-- Correo electrónico del usuario -->
+                    <div class="main__div--form">
+                        <label for="email" class="form__label">Correo electrónico</label>
+                        <input type="email" id="email" autocomplete="email" name="email" class="form__input" placeholder="Email*" required>
+                    </div>
+                    <!-- Mensaje del usuario -->
+                    <div class="main__div--form">
+                        <label for="mensaje" class="form__label">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" class="form__input formulario__textarea"
+                            placeholder="Cuéntame qué necesitas..." required></textarea>
+                    </div>
+                    <!-- Fichero a adjuntar (Opcional) -->
+                    <div class="main__div--form">
+                        <label for="fichero" class="form__label">Fichero a adjuntar (Opcional)</label>
+                        <input type="file" id="fichero" name="fichero" class="form__input--file">
+                    </div>
+                    <!-- Botón de envío del formulario -->
+                    <button type="submit" class="form__button" aria-label="Enviar formulario">ENVIAR MENSAJE</button>
+                </form>
+            </section>
+            <!-- iFrame con la localización del centro CEI -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3170.2634119825457!2d-5.991435254116646!3d37.383602400333494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd126c394a7636c7%3A0x2d81bc33cd395f44!2sCEI%3A%20Centro%20de%20Estudios%20Innovaci%C3%B3n!5e0!3m2!1ses!2ses!4v1768231791263!5m2!1ses!2ses"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación del CEI"></iframe>
+        </div>
+    </main>
+
+    <!-- Footer de la página -->
+    <footer>
+        <!-- Bloque superior del footer -->
+        <div class="footer__div--top">
+            <!-- Información relacionada con temas legales -->
+            <div class="footer__div--policy">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html" title="Avisos legales">Avisos
+                            legales</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de privacidad">Política de privacidad</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de cookies">Política de cookies</a></li>
+                </ul>
+            </div>
+            <!-- Links a redes sociales -->
+            <div class="footer__div--links">
+                <div class="footer__div--logo">
+                    <a class="footer__a" title="Inicio" href="index.html">
+                        <img class="footer__logo" src="images/logotipo_blanco.svg" loading="lazy"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                </div>
+                <div class="footer__div-social">
+                    <!-- Link a Instagram -->
+                    <div class="footer__div--instagram">
+                        <a href="https://www.instagram.com/manuelcsgr" target="_blank" rel="noopener noreferrer"
+                            title="Instagram">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/instagram.svg"
+                                    alt="Enlace al instagram personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a Facebook -->
+                    <div class="footer__div--facebook">
+                        <a href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                            target="_blank" rel="noopener noreferrer" title="Facebook">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/facebook.svg"
+                                    alt="Enlace al Facebook personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a LinkedIn -->
+                    <div class="footer__div--linkedin">
+                        <a href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/linkedin.svg"
+                                    alt="Enlace al LinkedIn personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a GitHub -->
+                    <div class="footer__div--github">
+                        <a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                            rel="noopener noreferrer" title="GitHub">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/github.svg"
+                                    alt="Enlace al GitHub personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Otra información de interés -->
+            <div class="footer__div--contact">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="sobre_gribeniuk.html" title="Gribeniuk">Gribeniuk</a></li>
+                    <li class="footer__li--top"><a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025"
+                            target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                    <li class="footer__li--top"><a href="contacto.html" title="Contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Bloque inferior del footer -->
+        <div class="footer__div--bottom">
+            <p>&copy; Gribeniuk | Manuel Castillo Gribeniuk | manuelcastillogr2003@gmail.com</p>
+        </div>
+    </footer>
+</body>
+
+</html>

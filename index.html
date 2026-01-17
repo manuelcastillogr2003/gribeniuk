@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg" href="images/logo.svg">
+    <!-- Preload de las primeras imágenes del carrusel de derecha a izquierda -->
+    <link rel="preload" as="image" href="images/item_left_uno.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/item_left_dos.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/item_left_tres.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/item_left_cuatro.webp" type="image/webp">
+    <!-- Preload de las primeras imágenes del carrusel de izquierda a derecha -->
+    <link rel="preload" as="image" href="images/item_right_uno.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/item_right_dos.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/item_right_tres.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/item_right_cuatro.webp" type="image/webp">
+    <!-- Link de la hoja de estilos y JS -->
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <script src="js/main.js" defer></script>
+    <!-- Meta tags de las tipografías usadas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Stack+Sans+Notch:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta name="description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gribeniuk.es/">
+    <meta property="og:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="og:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="og:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gribeniuk.es/">
+    <meta property="twitter:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="twitter:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="twitter:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+</head>
+
+<body>
+    <!-- Header y nav de la página -->
+    <header class="'header">
+        <div class="header__div">
+            <!-- Menú hamburguesa que aparecerá solo en pantallas pequeñas -->
+            <button class="header__button--mobile" aria-label="Abrir menú">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+            <!-- Logotipo del sitio -->
+            <a class="header__a" title="Inicio" href="index.html">
+                <img class="header__img" src="images/logotipo_negro.svg" alt="Logotipo 'gribeniuk' en color negro">
+            </a>
+            <!-- Menú de navegación con las secciones principales -->
+            <nav class="header__nav">
+                <div class="header__div--nav"><a class="header__a--nav" title="Sobre Gribeniuk"
+                        href="sobre_gribeniuk.html">Sobre "Gribeniuk"</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav" title="Proyectos"
+                        href="proyectos.html">Proyectos</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav contacto" title="Contacto"
+                        href="contacto.html">Contacto</a></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Menú lateral en móviles -->
+        <aside class="main__aside--mobile">
+            <nav>
+                <div class="aside__div--mobile">
+                    <a class="aside__a--mobile" href="index.html" title="Página de inicio">
+                        <img loading="lazy" class="aside__img--mobile" src="images/logotipo_negro.svg"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                    <!-- Botón para cerrar el menú lateral -->
+                    <button class="aside__button--close" aria-label="Cerrar menú lateral"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="blue" class="bi bi-x-lg"
+                            viewBox="0 0 16 16">
+                            <path
+                                d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <!-- Menú de navegación en móvil -->
+                <ul class="main__nav--mobile">
+                    <li class="main__li--mobile"><a href="sobre_gribeniuk.html" title="Sobre 'Gribeniuk'">Sobre
+                            Gribeniuk</a></li>
+                    <li class="main__li--mobile"><a href="proyectos.html" title="Proyectos">Proyectos</a>
+                        <!-- Submenú de proyectos -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a href="arte_en_pared.html"
+                                    title="Página del proyecto 'Arte en Pared'">'Arte en Pared'</a></li>
+                            <li class="main__li--mobile"><a href="pitchpipe.html"
+                                    title="Página del proyecto 'Pitchpipe'">'Pitchpipe'</a></li>
+                        </ul>
+                    </li>
+                    <li class="main__li--mobile"><a href="contacto.html" title="Página de contacto">Contacto</a></li>
+                    <li class="main__li--mobile"><a href="#redesSociales" title="Redes sociales">Redes sociales</a>
+                        <!-- Submenú de redes sociales -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a
+                                    href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/"
+                                    target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a></li>
+                            <li class="main__li--mobile"><a href="https://www.instagram.com/manuelcsgr" target="_blank"
+                                    rel="noopener noreferrer" title="Instagram">Instagram</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                                    target="_blank" rel="noopener noreferrer" title="Facebook">Facebook</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                                    rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- Portada de la página inicial -->
+        <div class="main__h1--fondo">
+            <h1>Tu web mola, si la hago yo.</h1>
+            <p class="star">★</p>
+            <!-- Marquee hecho con html y css -->
+            <div class="wrapper">
+                <!-- Primer marquee, que irá de derecha a izquierda. 8 imágenes -->
+                <picture class="item item-uno">
+                    <source srcset="images/item_left_uno.webp" type="image/webp">
+                    <img src="images/item_left_uno.jpg"
+                        alt="Captura de pantalla de la página de inicio de 'Arte en Pared'">
+                </picture>
+                <picture class="item item-dos">
+                    <source srcset="images/item_left_dos.webp" type="image/webp">
+                    <img src="images/item_left_dos.jpg"
+                        alt="Captura de pantalla del menú lateral de la réplica de la web de 'Stockholm'">
+                </picture>
+                <picture class="item item-tres">
+                    <source srcset="images/item_left_tres.webp" type="image/webp">
+                    <img src="images/item_left_tres.jpg"
+                        alt="Captura de pantalla de un lightbox hecho manualmente por Manuel Castillo Gribeniuk">
+                </picture>
+                <picture class="item item-cuatro">
+                    <source srcset="images/item_left_cuatro.webp" type="image/webp">
+                    <img src="images/item_left_cuatro.jpg"
+                        alt="Captura de pantalla de una de las secciones de la web 'Arte en Pared'">
+                </picture>
+                <picture class="item item-cinco">
+                    <source srcset="images/item_left_cinco.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_cinco.jpg"
+                        alt="Captura de pantalla de la pantalla de inicio de sesión de la web 'Pitchpipe'">
+                </picture>
+                <picture class="item item-seis">
+                    <source srcset="images/item_left_seis.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_seis.jpg"
+                        alt="Captura de pantalla de la réplica de Carlash con el hover de 'Roca (sanitarios)'">
+                </picture>
+                <picture class="item item-siete">
+                    <source srcset="images/item_left_siete.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_siete.jpg"
+                        alt="Captura de pantalla del formulario de contacto de la web 'Arte en Pared'">
+                </picture>
+                <picture class="item item-ocho">
+                    <source srcset="images/item_left_ocho.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_ocho.jpg"
+                        alt="Captura de pantalla de la réplica de Carlash con el hover de 'ZPump Urban Fit'">
+                </picture>
+            </div>
+            <!-- Segundo marquee, que irá de izquierda a derecha. 8 imágenes -->
+            <div class="wrapper">
+                <picture class="item__right item-uno">
+                    <source srcset="images/item_right_uno.webp" type="image/webp">
+                    <img src="images/item_right_uno.jpg"
+                        alt="Captura de pantalla de la página de productos de 'Arte en Pared'">
+                </picture>
+                <picture class="item__right item-dos">
+                    <source srcset="images/item_right_dos.webp" type="image/webp">
+                    <img src="images/item_right_dos.jpg"
+                        alt="Captura de pantalla del menú lateral de la réplica de la web de 'Stockholm'">
+                </picture>
+                <picture class="item__right item-tres">
+                    <source srcset="images/item_right_tres.webp" type="image/webp">
+                    <img src="images/item_right_tres.jpg"
+                        alt="Captura de pantalla de la réplica de 'Carlash' con el hover de 'Alhambra'">
+                </picture>
+                <picture class="item__right item-cuatro">
+                    <source srcset="images/item_right_cuatro.webp" type="image/webp">
+                    <img src="images/item_right_cuatro.jpg"
+                        alt="Captura de pantalla del formulario de contacto de la réplica de 'Stockholm'">
+                </picture>
+                <picture class="item__right item-cinco">
+                    <source srcset="images/item_right_cinco.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_cinco.jpg"
+                        alt="Captura de pantalla de la pantalla del slider de la web 'Pitchpipe' con una imagen de una pared llena de pósters de álbums musicales y vinilos.">
+                </picture>
+                <picture class="item__right item-seis">
+                    <source srcset="images/item_right_seis.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_seis.jpg"
+                        alt="Captura de pantalla de la página 'About us' de la réplica de 'Stockholm'">
+                </picture>
+                <picture class="item__right item-siete">
+                    <source srcset="images/item_right_siete.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_siete.jpg"
+                        alt="Captura de pantalla del carrusel de pósters y productos de la web 'Arte en Pared'">
+                </picture>
+                <picture class="item__right item-ocho">
+                    <source srcset="images/item_right_ocho.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_ocho.jpg"
+                        alt="Captura de pantalla de la réplica de Carlash con el hover de 'ZPump Urban Fit'">
+                </picture>
+            </div>
+        </div>
+        <!-- Primer bloque de la página con info para encaminar al lector a contactar conmigo -->
+        <div class="main__div">
+            <!-- Sección de texto -->
+            <section>
+                <h2>NECESITAS UN DISEÑADOR WEB ESTRATÉGICO</h2>
+                <p>Sé que tu pasión es tu <strong>negocio</strong>, no el código HTML ni las configuraciones de
+                    servidores. Tampoco
+                    buscas convertirte en un experto en <strong>marketing digital</strong> de la noche a la mañana ni
+                    perder horas
+                    frustrantes viendo tutoriales que no llevan a nada. Eres un <strong>profesional</strong> que quiere
+                    ver resultados
+                    tangibles y dejar de perder <strong>oportunidades de venta.</strong></p>
+                <p>Mientras tú te desgastas intentando descifrar cómo posicionar un botón o por qué tu página no se ve
+                    bien en móviles, tu <strong>competencia</strong> sigue captando a los <strong>clientes</strong> que
+                    deberían ser tuyos. No tienes por
+                    qué cargar con esa frustración técnica. Delegar el diseño de tu plataforma en un
+                    <strong>profesional</strong> no es
+                    solo una cuestión estética; es la decisión inteligente para recuperar tu <strong>tiempo</strong> y
+                    asegurarte de que
+                    cada visita a tu web se convierta en una <strong>oportunidad de negocio real</strong>. Tú te
+                    encargas de lo que mejor
+                    sabes hacer, y yo me encargo de que tu web trabaje para ti las <strong>24 horas</strong>.
+                </p>
+                <p>Necesitas una <strong>solución efectiva</strong>. Una web diseñada por un <strong>especialista
+                        freelance</strong> que entienda la
+                    psicología de la venta y construya tu sitio con un único objetivo: <strong>rentabilidad y
+                        autoridad.</strong></p>
+                <!-- Botón que redirige a la página de contacto -->
+                <button id="botonContacto" aria-label="Ir a página de contacto">CONTACTA CONMIGO</button>
+            </section>
+            <!-- Foto de retrato mía -->
+            <picture>
+                <source srcset="images/retrato_manuel_castillo_inicio.webp" type="image/webp">
+                <img loading="lazy" src="images/retrato_manuel_castillo_inicio.jpg"
+                    alt="Retrato de un chico con pelo corto moreno y traje de chaqueta mirando hacia su lado derecho con un fondo de papel arrugado.">
+            </picture>
+        </div>
+        <!-- Sección de textos e íconos explicando los puntos fuerte del servicio -->
+        <section class="main__section--iconos">
+            <h2>¿Por qué elegir Gribeniuk?</h2>
+            <div class="main__div--iconos">
+                <!-- Cuatro secciones, cada una con un svg y un texto representativo -->
+                <!-- Primera sección: CERCANÍA -->
+                <section>
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M17.6153 12.7724L14.7613 10.014L10.8738 13.0663C9.87738 13.8485 8.45364 13.7632 7.55789 12.8674C6.58224 11.8918 6.58004 10.3106 7.55296 9.33223L10.9792 5.88687C9.86571 5.16585 8.40768 5.26131 7.39716 6.12703L5.44921 7.79585C5.3133 7.91229 5.14023 7.97629 4.96126 7.97629H2.75C2.33579 7.97629 2 8.31207 2 8.72629V14.7558C2 15.17 2.33579 15.5058 2.75 15.5058H4.83766C5.05324 15.5058 5.2584 15.5986 5.40079 15.7604L7.74003 18.4197C8.49372 19.2765 9.76945 19.4335 10.7083 18.7849L11.3925 18.3122L12.1263 18.5611C13.0569 18.8769 14.0847 18.5522 14.665 17.7591L15.135 17.1168L15.4611 17.1608C16.3853 17.2854 17.2905 16.827 17.7371 16.0084L18.0297 15.4702C18.5153 14.58 18.3459 13.4755 17.6153 12.7724Z" />
+                        <path
+                            d="M18.9239 15.9188C19.6048 14.6387 19.3548 13.0591 18.308 12.0511L15.5553 9.39068L15.7076 9.27115C15.9461 9.08387 15.9643 8.72909 15.7463 8.51834C15.5667 8.34476 15.2865 8.33035 15.09 8.4846L14.0355 9.31253L10.2562 12.2797C9.65789 12.7495 8.80291 12.6982 8.26499 12.1603C7.6791 11.5744 7.67778 10.6249 8.26204 10.0374L11.8248 6.45474C13.2178 5.12914 15.3979 5.07081 16.8614 6.3357L18.5483 7.79371C18.6846 7.91148 18.8587 7.97629 19.0388 7.97629H21.25C21.6642 7.97629 22 8.31207 22 8.72629V15.1688C22 15.583 21.6642 15.9188 21.25 15.9188H18.9239Z" />
+                    </svg>
+                    <h3>CERCANÍA</h3>
+                    <p>Porque no hablas con una <strong>agencia multinacional</strong>, hablas <strong>conmigo</strong>.
+                        Sin intermediarios, sin teléfonos
+                        rotos y con una <strong>comunicación</strong> directa y humana desde el primer día.</p>
+                </section>
+                <!-- Segunda sección: TRANSPARENCIA -->
+                <section>
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12.75 7.39648C13.9043 7.07002 14.75 6.00878 14.75 4.75C14.75 3.23122 13.5188 2 12 2C10.4812 2 9.25 3.23122 9.25 4.75C9.25 6.00878 10.0957 7.07002 11.25 7.39648V9H9.375C8.96079 9 8.625 9.33579 8.625 9.75C8.625 10.1642 8.96079 10.5 9.375 10.5H11.25L11.25 20.5H11.0029C8.10344 20.5 5.75293 18.1495 5.75293 15.25V14.4382L6.71984 15.4045C7.01283 15.6973 7.4877 15.6971 7.7805 15.4041C8.0733 15.1112 8.07315 14.6363 7.78016 14.3435L5.53023 12.095C5.23739 11.8023 4.76279 11.8023 4.46993 12.095L2.21986 14.3435C1.92686 14.6363 1.92669 15.1111 2.21948 15.4041C2.51227 15.6971 2.98715 15.6973 3.28014 15.4045L4.25293 14.4324V15.25C4.25293 18.9779 7.27501 22 11.0029 22H12.9958C16.7238 22 19.7458 18.9779 19.7458 15.25V14.4311L20.7198 15.4045C21.0128 15.6973 21.4877 15.6971 21.7805 15.4041C22.0733 15.1112 22.0731 14.6363 21.7802 14.3435L19.5302 12.095C19.2374 11.8023 18.7628 11.8023 18.4699 12.095L16.2199 14.3435C15.9269 14.6363 15.9267 15.1111 16.2195 15.4041C16.5123 15.6971 16.9871 15.6973 17.2801 15.4045L18.2458 14.4395V15.25C18.2458 18.1495 15.8953 20.5 12.9958 20.5H12.75L12.75 10.5H14.625C15.0392 10.5 15.375 10.1642 15.375 9.75C15.375 9.33579 15.0392 9 14.625 9H12.75V7.39648ZM10.75 4.75C10.75 4.05964 11.3096 3.5 12 3.5C12.6904 3.5 13.25 4.05964 13.25 4.75C13.25 5.44036 12.6904 6 12 6C11.3096 6 10.75 5.44036 10.75 4.75Z" />
+                    </svg>
+                    <h3>TRANSPARENCIA</h3>
+                    <p>Porque odio la <strong>letra pequeña</strong> tanto como tú. Te explicaré cada paso del proceso,
+                        los costes y los
+                        plazos con total <strong>transparencia</strong> para que siempre tengas el
+                        <strong>control</strong>.
+                    </p>
+                </section>
+                <!-- Tercera sección: COMPROMISO -->
+                <section>
+                    <svg viewBox="0 0 24 25" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M11.25 2.75C6.14154 2.75 2 6.89029 2 11.998C2 17.1056 6.14154 21.2459 11.25 21.2459C13.5335 21.2459 15.6238 20.4187 17.2373 19.0475L20.7182 22.5287C21.011 22.8216 21.4859 22.8217 21.7788 22.5288C22.0717 22.2359 22.0718 21.761 21.7789 21.4681L18.2983 17.9872C19.6714 16.3736 20.5 14.2826 20.5 11.998C20.5 6.89029 16.3585 2.75 11.25 2.75ZM3.5 11.998C3.5 7.71905 6.96962 4.25 11.25 4.25C15.5304 4.25 19 7.71905 19 11.998C19 16.2769 15.5304 19.7459 11.25 19.7459C6.96962 19.7459 3.5 16.2769 3.5 11.998Z" />
+                    </svg>
+                    <h3>COMPROMISO</h3>
+                    <p>Porque tomo tu proyecto <strong>como si fuera mío</strong>. No desaparezco una vez entregado el
+                        trabajo; busco
+                        crear
+                        <strong>relaciones a largo plazo</strong> basadas en resultados reales.
+                    </p>
+                </section>
+                <!-- Cuarta sección: AGILIDAD -->
+                <section>
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M20.6216 4.04316C20.5821 3.69619 20.3083 3.4224 19.9614 3.38283C16.2551 2.96017 12.3947 4.17038 9.55023 7.01484C8.88176 7.6833 8.30341 8.40811 7.81526 9.174L7.81222 9.17412C7.73555 9.29444 7.6611 9.41579 7.58888 9.53809C6.86872 10.7576 6.37031 12.0714 6.09345 13.4211C6.0428 13.668 6.11958 13.9239 6.29782 14.1021L9.89702 17.7013C10.0752 17.8795 10.3311 17.9563 10.578 17.9057C11.9273 17.6291 13.2409 17.1311 14.4602 16.4114C15.3628 15.8787 16.2129 15.225 16.987 14.4509L16.9887 14.4525C19.8326 11.6087 21.0435 7.74873 20.6216 4.04316ZM16.0256 7.9789C16.9258 8.87906 16.9258 10.3385 16.0256 11.2387C15.1255 12.1388 13.666 12.1388 12.7659 11.2387C11.8657 10.3385 11.8657 8.87906 12.7659 7.9789C13.666 7.07874 15.1255 7.07874 16.0256 7.9789Z" />
+                        <path
+                            d="M14.6579 17.4504C13.4302 18.1321 12.1206 18.6103 10.7788 18.8853C10.5634 18.9295 10.3452 18.9321 10.1346 18.8963C10.256 19.6277 10.2443 20.3772 10.0992 21.1059C10.0429 21.3884 10.1534 21.6782 10.3836 21.8515C10.6137 22.0248 10.9228 22.0509 11.1788 21.9188C11.7836 21.6065 12.3505 21.1972 12.856 20.6917C13.7817 19.766 14.3823 18.6383 14.6579 17.4504Z" />
+                        <path
+                            d="M5.10306 13.866C5.06703 13.6549 5.06956 13.4361 5.11385 13.2201C5.38883 11.8796 5.86653 10.5713 6.54731 9.34479C5.36096 9.62075 4.23474 10.2211 3.31006 11.1457C2.80493 11.6509 2.39581 12.2173 2.08364 12.8217C1.95144 13.0776 1.97753 13.3867 2.15076 13.6169C2.324 13.847 2.61377 13.9577 2.89631 13.9015C3.62408 13.7567 4.37256 13.7449 5.10306 13.866Z" />
+                        <path
+                            d="M3.03001 20.25C3.04425 20.6429 3.35947 20.9583 3.75235 20.9725L3.75361 20.9726L3.75565 20.9727L3.76203 20.9729L3.78367 20.9735C3.79965 20.9739 3.82143 20.9744 3.8484 20.9749L3.86028 20.9751C3.92523 20.9761 4.01715 20.9767 4.12879 20.9755C4.35089 20.9731 4.65671 20.9631 4.9863 20.9323C5.31222 20.9019 5.68221 20.8492 6.02513 20.7549C6.34629 20.6666 6.74723 20.5151 7.03929 20.223C7.93945 19.3229 7.93945 17.8634 7.03929 16.9633C6.13913 16.0631 4.67969 16.0631 3.77953 16.9633C3.48747 17.2553 3.33595 17.6563 3.24764 17.9774C3.15335 18.3204 3.10068 18.6903 3.07022 19.0163C3.03942 19.3459 3.02946 19.6517 3.02704 19.8738C3.02582 19.9854 3.02649 20.0773 3.0275 20.1423C3.028 20.1748 3.02859 20.2006 3.02907 20.2189L3.0297 20.2405L3.0299 20.2469L3.03001 20.25Z" />
+                    </svg>
+                    <h3>AGILIDAD</h3>
+                    <p>Porque tu <strong>tiempo</strong> vale oro. Utilizo metodologías de trabajo optimizadas para
+                        <strong>cumplir los plazos</strong>
+                        estipulados sin sacrificar ni un ápice de <strong>calidad</strong>.
+                    </p>
+                </section>
+            </div>
+        </section>
+        <!-- Tercer bloque de la página con info para incitar al lector a conocer un poco más de mí -->
+        <div class="main__div">
+            <!-- Segunda foto/retrato mío -->
+            <picture>
+                <source srcset="images/retrato_manuel_castillo_orla.webp" type="image/webp">
+                <img loading="lazy" src="images/retrato_manuel_castillo_orla.jpg"
+                    alt="Retrato de un chico moreno vistiendo una orla naranja de graduación con un fondo azul">
+            </picture>
+            <!-- Sección de texto con toda la info -->
+            <section>
+                <h2>MÁS QUE CÓDIGO, UN ALIADO PARA TU PROYECTO</h2>
+                <p>Seguro que te has preguntado quién está detrás de todo esto. Soy <strong>Manuel</strong>, y mi camino
+                    hasta aquí no ha
+                    sido casualidad. Me he formado a fondo en desarrollo de <strong>HTML5, CSS y JavaScript</strong>
+                    para entender las entrañas
+                    de internet, pero siempre con un ojo puesto en el diseño que realmente <strong>comunica</strong>. No
+                    me limito a
+                    'hacer páginas'; aplico lo que he estudiado para crear <strong>herramientas</strong> que sean
+                    rápidas, seguras y,
+                    sobre todo, <strong>útiles</strong> para gente como tú.</p>
+                <p>Lo que te ofrezco no es un servicio empaquetado, sino mi <strong>compromiso personal</strong>. Me
+                    apasiona ver cómo un
+                    negocio crece cuando tiene una <strong>base digital sólida</strong>. Si buscas a alguien que se tome
+                    tu proyecto con
+                    la misma seriedad que tú, que sepa explicarte las cosas claras (sin tecnicismos innecesarios) y que
+                    tenga la formación técnica para respaldar cada decisión, <strong>quiero que nos conozcamos</strong>.
+                </p>
+                <!-- Botón que redirige a la página de 'Sobre 'Gribeniuk'' -->
+                <button id="botonGribeniuk" aria-label="Ir a página de 'Sobre Gribeniuk'">CONÓCEME</button>
+            </section>
+        </div>
+        <!-- Bloque fijo en la página (solo visible en pantallas > medianas con un enlace que redirige a instagram  -->
+        <div class="main__div--fixed">
+            <a href="https://www.instagram.com/manuelcsgr" target="_blank" rel="noopener noreferrer">
+                <picture>
+                    <img loading="lazy" class="main__img--fixed" src="images/instagram.svg"
+                        alt="Enlace al instagram personal del creador de la página">
+                </picture>
+            </a>
+        </div>
+        <!-- Grid con una galería de proyectos (lightbox) -->
+        <section class="main__section--lightbox">
+            <h2>ALGUNOS DE MIS PROYECTOS</h2>
+            <div class="main__div--lightbox">
+                <!-- Grid con 12 imágenes -->
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_left_uno.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_uno.jpg"
+                        alt="Captura de pantalla de la página de inicio de 'Arte en Pared'" class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_right_dos.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_dos.jpg"
+                        alt="Captura de pantalla del menú lateral de la réplica de la web de 'Stockholm'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_right_uno.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_uno.jpg"
+                        alt="Captura de pantalla de la página de productos de 'Arte en Pared'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_left_cinco.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_cinco.jpg"
+                        alt="Captura de pantalla de la pantalla de inicio de sesión de la web 'Pitchpipe'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_left_ocho.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_ocho.jpg"
+                        alt="Captura de pantalla de la réplica de Carlash con el hover de 'ZPump Urban Fit'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_right_seis.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_seis.jpg"
+                        alt="Captura de pantalla de la página 'About us' de la réplica de 'Stockholm'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_left_cuatro.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_cuatro.jpg"
+                        alt="Captura de pantalla de una de las secciones de la web 'Arte en Pared'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_right_cuatro.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_cuatro.jpg"
+                        alt="Captura de pantalla del formulario de contacto de la réplica de 'Stockholm'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_right_siete.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_siete.jpg"
+                        alt="Captura de pantalla del carrusel de pósters y productos de la web 'Arte en Pared'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_right_tres.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_right_tres.jpg"
+                        alt="Captura de pantalla de la réplica de 'Carlash' con el hover de 'Alhambra'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_left_siete.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_siete.jpg"
+                        alt="Captura de pantalla del formulario de contacto de la web 'Arte en Pared'"
+                        class="main__img--lightbox">
+                </picture>
+                <picture class="main__picture--lightbox">
+                    <source srcset="images/item_left_dos.webp" type="image/webp">
+                    <img loading="lazy" src="images/item_left_dos.jpg"
+                        alt="Captura de pantalla del menú lateral de la réplica de la web de 'Stockholm'"
+                        class="main__img--lightbox">
+                </picture>
+            </div>
+            <!-- Botón que redirige a la página de proyectos -->
+            <button id="botonProyectos" aria-label="Ir a página de 'Proyectos'">MIRA LO QUE HAGO</button>
+        </section>
+        <!-- Lightbox invisible hasta que se pulsa en una de las imágenes del grid -->
+        <div class="lightbox">
+            <!-- Botón para cerrar el lightbox -->
+            <button class="main__button--close" aria-label="Cerrar lightbox">
+                <svg class="main__svg--lightbox" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                    viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path
+                        d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                </svg>
+            </button>
+            <!-- Imagen grande del lightbox -->
+            <img loading="lazy" class="main__img--grande" src="images/item_left_uno.jpg"
+                alt="Imagen grande del lightbox">
+        </div>
+    </main>
+    <!-- Footer de la página -->
+    <footer>
+        <!-- Bloque superior del footer -->
+        <div class="footer__div--top">
+            <!-- Información relacionada con temas legales -->
+            <div class="footer__div--policy">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html" title="Avisos legales">Avisos
+                            legales</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de privacidad">Política de privacidad</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de cookies">Política de cookies</a></li>
+                </ul>
+            </div>
+            <!-- Links a redes sociales -->
+            <div class="footer__div--links">
+                <div class="footer__div--logo">
+                    <a class="footer__a" title="Inicio" href="index.html">
+                        <img class="footer__logo" src="images/logotipo_blanco.svg" loading="lazy"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                </div>
+                <div class="footer__div-social">
+                    <!-- Link a Instagram -->
+                    <div class="footer__div--instagram">
+                        <a href="https://www.instagram.com/manuelcsgr" target="_blank" rel="noopener noreferrer"
+                            title="Instagram">
+                            <picture>
+                                <img class="footer__img--social" src="images/instagram.svg"
+                                    alt="Enlace al instagram personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a Facebook -->
+                    <div class="footer__div--facebook">
+                        <a href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                            target="_blank" rel="noopener noreferrer" title="Facebook">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/facebook.svg"
+                                    alt="Enlace al Facebook personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a LinkedIn -->
+                    <div class="footer__div--linkedin">
+                        <a href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn">
+                            <picture>
+                                <img class="footer__img--social" src="images/linkedin.svg"
+                                    alt="Enlace al LinkedIn personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a GitHub -->
+                    <div class="footer__div--github">
+                        <a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                            rel="noopener noreferrer" title="GitHub">
+                            <picture>
+                                <img class="footer__img--social" src="images/github.svg"
+                                    alt="Enlace al GitHub personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Otra información de interés -->
+            <div class="footer__div--contact">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="sobre_gribeniuk.html" title="Gribeniuk">Gribeniuk</a></li>
+                    <li class="footer__li--top"><a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025"
+                            target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                    <li class="footer__li--top"><a href="contacto.html" title="Contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Bloque inferior del footer -->
+        <div class="footer__div--bottom">
+            <p>&copy; Gribeniuk | Manuel Castillo Gribeniuk | manuelcastillogr2003@gmail.com</p>
+        </div>
+    </footer>
+</body>
+
+</html>

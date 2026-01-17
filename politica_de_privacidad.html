@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Políticas de privacidad | Gribeniuk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg" href="images/logo.svg">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <script src="js/main.js" defer></script>
+    <!-- Meta tags de las tipografías usadas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Stack+Sans+Notch:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta name="description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gribeniuk.es/">
+    <meta property="og:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="og:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="og:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gribeniuk.es/">
+    <meta property="twitter:title" content="Manuel Castillo Gribeniuk | Portfolio de Marketing y Desarrollo Web">
+    <meta property="twitter:description"
+        content="Más que una web, una herramienta de venta. Soy Manuel Castillo Gribeniuk, diseñador web y especialista en marketing digital. ">
+    <meta property="twitter:image" content="https://gribeniuk.es/images/imagen_metatags.jpg">
+</head>
+
+<body>
+    <!-- Header y nav de la página -->
+    <header class="'header">
+        <div class="header__div">
+            <!-- Menú hamburguesa que aparecerá solo en pantallas pequeñas -->
+            <button class="header__button--mobile" aria-label="Abrir menú">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+            <!-- Logotipo del sitio -->
+            <a class="header__a" title="Inicio" href="index.html">
+                <img class="header__img" src="images/logotipo_negro.svg" alt="Logotipo 'gribeniuk' en color negro">
+            </a>
+            <!-- Menú de navegación con las secciones principales -->
+            <nav class="header__nav">
+                <div class="header__div--nav"><a class="header__a--nav" title="Sobre Gribeniuk"
+                        href="sobre_gribeniuk.html">Sobre "Gribeniuk"</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav" title="Proyectos"
+                        href="proyectos.html">Proyectos</a>
+                </div>
+                <div class="header__div--nav"><a class="header__a--nav contacto" title="Contacto"
+                        href="contacto.html">Contacto</a></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Menú lateral en móviles -->
+        <aside class="main__aside--mobile">
+            <nav>
+                <div class="aside__div--mobile">
+                    <a class="aside__a--mobile" href="index.html" title="Página de inicio">
+                        <img loading="lazy" class="aside__img--mobile" src="images/logotipo_negro.svg"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                    <!-- Botón para cerrar el menú lateral -->
+                    <button class="aside__button--close" aria-label="Cerrar menú lateral"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                            fill="blue" class="bi bi-x-lg" viewBox="0 0 16 16">
+                            <path
+                                d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                        </svg>
+                    </button>
+                </div>
+                <!-- Menú de navegación en móvil -->
+                <ul class="main__nav--mobile">
+                    <li class="main__li--mobile"><a href="sobre_gribeniuk.html" title="Sobre 'Gribeniuk'">Sobre
+                            Gribeniuk</a></li>
+                    <li class="main__li--mobile"><a href="proyectos.html" title="Proyectos">Proyectos</a>
+                        <!-- Submenú de proyectos -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a href="arte_en_pared.html" title="Página del proyecto 'Arte en Pared'">'Arte en Pared'</a></li>
+                            <li class="main__li--mobile"><a href="pitchpipe.html" title="Página del proyecto 'Pitchpipe'">'Pitchpipe'</a></li>
+                        </ul>
+                    </li>
+                    <li class="main__li--mobile"><a href="contacto.html" title="Página de contacto">Contacto</a></li>
+                    <li class="main__li--mobile"><a href="#redesSociales" title="Redes sociales">Redes sociales</a>
+                        <!-- Submenú de redes sociales -->
+                        <ul class="main__ul--mobile">
+                            <li class="main__li--mobile"><a
+                                    href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/"
+                                    target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a></li>
+                            <li class="main__li--mobile"><a href="https://www.instagram.com/manuelcsgr" target="_blank"
+                                    rel="noopener noreferrer" title="Instagram">Instagram</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                                    target="_blank" rel="noopener noreferrer" title="Facebook">Facebook</a></li>
+                            <li class="main__li--mobile"><a
+                                    href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                                    rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- Artículo con toda la política de privacidad por secciones -->
+        <article>
+            <h1>POLÍTICA DE PRIVACIDAD</h1>
+            <p>Manuel Castillo Gribeniuk (en adelante, el responsable), con domicilio en Sevilla, España, y titular del
+                sitio web https://www.gribeniuk.com (en adelante, "el sitio web"), informa a los usuarios del mismo
+                sobre su política respecto del tratamiento y protección de los datos de carácter personal que puedan ser
+                recabados por la navegación o la cumplimentación del formulario de contacto.</p>
+            <!-- Primer bloque de información -->
+            <section>
+                <h2>Marco normativo y cumplimiento legal</h2>
+                <p>El responsable garantiza el cumplimiento de la normativa vigente en materia de protección de datos
+                    personales, reflejada en:</p>
+                <ul>
+                    <li><strong>El Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo</strong>, de 27 de
+                        abril de 2016,
+                        relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos
+                        personales y a la libre circulación de estos datos (RGPD).</li>
+                    <li><strong>La Ley Orgánica 3/2018</strong>, de 5 de diciembre, de Protección de Datos Personales y
+                        garantía de los
+                        derechos digitales (LOPDGDD).</li>
+                    <li><strong>La Ley 34/2002</strong>, de 11 de julio, de Servicios de la Sociedad de la Información y
+                        de Comercio Electrónico (LSSI-CE).</li>
+                </ul>
+                <p>El uso de este sitio web implica la aceptación de esta Política de Privacidad, así como de las
+                    condiciones incluidas en el Aviso Legal.</p>
+            </section>
+            <!-- Segundo bloque de información -->
+            <section>
+                <h2>Identidad del responsable del tratamiento</h2>
+                <ul>
+                    <li><strong>Titular:</strong> Manuel Castillo Gribeniuk</li>
+                    <li><strong>Domicilio:</strong> Sevilla, España</li>
+                    <li><strong>Actividad:</strong> Diseño y Desarrollo Web / Marketing Digital</li>
+                    <li><strong>Correo electrónico de contacto:</strong> manuelcastillogr2003@gmail.com</li>
+                    <li><strong>Sitio web:</strong> https://www.gribeniuk.com</li>
+                </ul>
+            </section>
+            <!-- Tercer bloque de información -->
+            <section>
+                <h2>Principios aplicados en el tratamiento de datos</h2>
+                <p>En el tratamiento de sus datos personales, el responsable aplicará los siguientes principios que se
+                    ajustan a las exigencias del nuevo reglamento europeo de protección de datos:</p>
+                <ul>
+                    <li><strong>Principio de licitud, lealtad y transparencia:</strong> Siempre requeriremos su
+                        consentimiento para el
+                        tratamiento de sus datos personales para uno o varios fines específicos que le informaremos
+                        previamente con absoluta transparencia.</li>
+                    <li><strong>Principio de minimización de datos:</strong> Solo solicitaremos datos estrictamente
+                        necesarios en
+                        relación con los fines para los que los requerimos. Los mínimos posibles.</li>
+                    <li><strong>Principio de limitación del plazo de conservación:</strong> Los datos serán mantenidos
+                        durante no más
+                        tiempo del necesario para los fines del tratamiento, en función a la finalidad, le informaremos
+                        del plazo de conservación correspondiente.</li>
+                    <li><strong>Principio de integridad y confidencialidad:</strong> Sus datos serán tratados de tal
+                        manera que se
+                        garantice una seguridad adecuada de los datos personales y se garantice confidencialidad. Debe
+                        saber que tomamos todas las precauciones necesarias para evitar el acceso no autorizado o uso
+                        indebido de los datos de nuestros usuarios por parte de terceros.</li>
+                </ul>
+            </section>
+            <!-- Cuarto bloque de información -->
+            <section>
+                <h2>Obtención y categoría de los datos personales</h2>
+                <p>Para navegar por https://www.gribeniuk.com no es necesario que facilite ningún dato de carácter
+                    personal. Los casos en los que sí proporciona sus datos personales son exclusivamente al contactar
+                    a través del formulario de contacto habilitado en el sitio web o al enviar un correo electrónico.
+                </p>
+                <p>Las categorías de datos que se tratan son únicamente datos identificativos (Nombre, apellidos y
+                    correo electrónico). No se tratan categorías de datos especialmente protegidos (como datos de salud,
+                    ideología, afiliación sindical, etc.).</p>
+            </section>
+            <!-- Quinto bloque de información -->
+            <section>
+                <h2>Finalidad del tratamiento de sus datos personales</h2>
+                <p>Cuando un usuario se conecta al sitio web para mandar un correo al titular o rellenar el formulario
+                    de contacto, está facilitando información de carácter personal de la que es responsable Manuel
+                    Castillo Gribeniuk. Esa información puede incluir datos de carácter personal como pueden ser su
+                    dirección IP, nombre, dirección física, dirección de correo electrónico, número de teléfono y otra
+                    información. Al facilitar esta información, el usuario da su consentimiento para que su información
+                    sea recopilada, utilizada, gestionada y almacenada por https://www.gribeniuk.com, solo como se
+                    describe en el Aviso Legal y en la presente Política de Privacidad.</p>
+                <p>Existen otras finalidades por las que tratamos sus datos personales:</p>
+                <ul>
+                    <li><strong>Para atender las solicitudes, dudas o consultas:</strong> Utilizamos los datos
+                        facilitados en el formulario de contacto para responder a las peticiones de los usuarios, dudas,
+                        quejas, comentarios o inquietudes que puedan tener relativas a la información incluida en el
+                        sitio web, los servicios que se prestan a través del mismo, el tratamiento de sus datos
+                        personales, cuestiones referentes a los textos legales incluidos en el sitio web, así como
+                        cualesquiera otras consultas que pueda tener y que no estén sujetas a las condiciones de
+                        contratación.</li>
+                    <li><strong>Para garantizar el cumplimiento de las condiciones de uso y la ley aplicable:</strong>
+                        Esto puede incluir el desarrollo de herramientas y algoritmos que ayudan a este sitio web a
+                        garantizar la confidencialidad de los datos personales que recoge.</li>
+                    <li><strong>Para apoyar y mejorar los servicios que ofrece este sitio web:</strong> Se utilizan
+                        también otros datos no identificativos que se obtienen mediante algunas cookies que se descargan
+                        en el ordenador del usuario cuando navega en este sitio web.</li>
+                </ul>
+            </section>
+            <!-- Sexto bloque de información -->
+            <section>
+                <h2>Legitimación para el tratamiento de sus datos</h2>
+                <p>La base legal para el tratamiento de sus datos es: el consentimiento.</p>
+                <p>Para contactar a través del formulario de este sitio web se requiere el consentimiento expreso del
+                    usuario con esta política de privacidad. Dicho consentimiento es libre, específico, informado e
+                    inequívoco.</p>
+            </section>
+            <!-- Séptimo bloque de información -->
+            <section>
+                <h2>Tiempo de conservación de los datos</h2>
+                <p>Los datos personales proporcionados se conservarán:</p>
+                <ul>
+                    <li>Mientras se mantenga la relación mercantil o profesional.</li>
+                    <li>Hasta que no se solicite su supresión por el interesado.</li>
+                    <li>Durante el tiempo necesario para cumplir con las obligaciones legales.</li>
+                </ul>
+            </section>
+            <!-- Octavo bloque de información -->
+            <section>
+                <h2>Secreto y seguridad de los datos</h2>
+                <p>Manuel Castillo Gribeniuk se compromete en el uso y tratamiento de los datos incluidos personales de
+                    los usuarios, respetando su confidencialidad y a utilizarlos de acuerdo con la finalidad del mismo,
+                    así como a dar cumplimiento a su obligación de guardarlos y adaptar todas las medidas para evitar la
+                    alteración, pérdida, tratamiento o acceso no autorizado, de conformidad con lo establecido en la
+                    normativa vigente de protección de datos.</p>
+                <p>Este sitio web incluye un certificado SSL. Se trata de un protocolo de seguridad que hace que sus
+                    datos viajen de manera íntegra y segura, es decir, la transmisión de los datos entre un servidor y
+                    usuario web, y en retroalimentación, es totalmente cifrada o encriptada.</p>
+            </section>
+            <!-- Noveno bloque de información -->
+            <section>
+                <h2>Sus derechos al facilitar sus datos (Derechos ARCO-POL)</h2>
+                <p>Cualquier persona tiene derecho a obtener confirmación sobre si en https://www.gribeniuk.com se están
+                    tratando datos personales que les conciernan, o no. Las personas interesadas tienen derecho a:</p>
+                <ul>
+                    <li>Solicitar el acceso a los datos personales relativos al interesado.</li>
+                    <li>Solicitar su rectificación (si son incorrectos) o supresión.</li>
+                    <li>Solicitar la limitación de su tratamiento.</li>
+                    <li>Oponerse al tratamiento.</li>
+                    <li>Solicitar la portabilidad de los datos.</li>
+                </ul>
+                <p>Los interesados podrán acceder a sus datos personales, así como a solicitar la rectificación de los
+                    datos inexactos o, en su caso, solicitar su supresión cuando, entre otros motivos, los datos ya no
+                    sean necesarios para los fines que fueron recogidos. En determinadas circunstancias, los interesados
+                    podrán solicitar la limitación del tratamiento de sus datos, en cuyo caso únicamente los
+                    conservaremos para el ejercicio o la defensa de reclamaciones.</p>
+                <p>En determinadas circunstancias y por motivos relacionados con su situación particular, los
+                    interesados podrán oponerse al tratamiento de sus datos. Manuel Castillo Gribeniuk dejará de tratar
+                    los datos, salvo por motivos legítimos imperiosos, o el ejercicio o la defensa de posibles
+                    reclamaciones. Cómo interesado, tiene derecho a recibir los datos personales que le incumban, que
+                    nos haya facilitado y en un formato estructurado, de uso común y lectura mecánica, y a
+                    transmitirlos a otro responsable del tratamiento.</p>
+                <p>Para ejercitar estos derechos, el usuario puede enviar una comunicación por escrito al correo
+                    electrónico manuelcastillogr2003@gmail.com
+                    junto con una prueba válida en derecho, como una fotocopia del D.N.I. o equivalente, indicando en el
+                    asunto "PROTECCIÓN DE DATOS".</p>
+                <p>Asimismo, el interesado tiene derecho a presentar una reclamación ante la Autoridad de Control
+                    pertinente, en este caso, la Agencia Española de Protección de Datos (AEPD), si considera que el
+                    tratamiento de datos personales no se ajusta a la normativa vigente.</p>
+            </section>
+            <!-- Décimo bloque de información -->
+            <section>
+                <h2>Exactitud y veracidad de los datos</h2>
+                <p>El usuario es el único responsable de la veracidad y corrección de los datos que remita a
+                    https://www.gribeniuk.com exonerando al Prestador de cualquier responsabilidad al respecto. Los
+                    usuarios garantizan y responden, en cualquier caso, de la exactitud, vigencia y autenticidad de los
+                    datos personales facilitados, y se comprometen a mantenerlos debidamente actualizados. El usuario
+                    acepta proporcionar información completa y correcta en el formulario de contacto o suscripción.</p>
+            </section>
+            <!-- Undécimo bloque de información -->
+            <section>
+                <h2>Cambios en la política de privacidad</h2>
+                <p>El responsable se reserva el derecho a modificar la presente política para adaptarla a novedades
+                    legislativas o jurisprudenciales, así como a prácticas de la industria. En dichos supuestos, el
+                    prestador anunciará en esta página los cambios introducidos con razonable antelación a su puesta en
+                    práctica.</p>
+            </section>
+        </article>
+    </main>
+    <!-- Footer de la página -->
+    <footer>
+        <!-- Bloque superior del footer -->
+        <div class="footer__div--top">
+            <!-- Información relacionada con temas legales -->
+            <div class="footer__div--policy">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html" title="Avisos legales">Avisos
+                            legales</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de privacidad">Política de privacidad</a></li>
+                    <li class="footer__li--top"><a href="politica_de_privacidad.html"
+                            title="Política de cookies">Política de cookies</a></li>
+                </ul>
+            </div>
+            <!-- Links a redes sociales -->
+            <div class="footer__div--links">
+                <div class="footer__div--logo">
+                    <a class="footer__a" title="Inicio" href="index.html">
+                        <img class="footer__logo" src="images/logotipo_blanco.svg" loading="lazy"
+                            alt="Logotipo 'gribeniuk' en color negro">
+                    </a>
+                </div>
+                <div class="footer__div-social">
+                    <!-- Link a Instagram -->
+                    <div class="footer__div--instagram">
+                        <a href="https://www.instagram.com/manuelcsgr" target="_blank" rel="noopener noreferrer"
+                            title="Instagram">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/instagram.svg"
+                                    alt="Enlace al instagram personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a Facebook -->
+                    <div class="footer__div--facebook">
+                        <a href="https://www.facebook.com/profile.php?id=100071754007994&sk=about_places&locale=es_ES"
+                            target="_blank" rel="noopener noreferrer" title="Facebook">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/facebook.svg"
+                                    alt="Enlace al Facebook personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a LinkedIn -->
+                    <div class="footer__div--linkedin">
+                        <a href="https://www.linkedin.com/in/manuel-castillo-gribenuk-62ab27291/" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/linkedin.svg"
+                                    alt="Enlace al LinkedIn personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                    <!-- Link a GitHub -->
+                    <div class="footer__div--github">
+                        <a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025" target="_blank"
+                            rel="noopener noreferrer" title="GitHub">
+                            <picture>
+                                <img loading="lazy" class="footer__img--social" src="images/github.svg"
+                                    alt="Enlace al GitHub personal del creador de la página">
+                            </picture>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Otra información de interés -->
+            <div class="footer__div--contact">
+                <ul class="footer__ul--top">
+                    <li class="footer__li--top"><a href="sobre_gribeniuk.html" title="Gribeniuk">Gribeniuk</a></li>
+                    <li class="footer__li--top"><a href="https://github.com/manuelcastillogr2003/DW-Octubre-2025"
+                            target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a></li>
+                    <li class="footer__li--top"><a href="contacto.html" title="Contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Bloque inferior del footer -->
+        <div class="footer__div--bottom">
+            <p>&copy; Gribeniuk | Manuel Castillo Gribeniuk | manuelcastillogr2003@gmail.com</p>
+        </div>
+    </footer>
+</body>
+
+</html>
